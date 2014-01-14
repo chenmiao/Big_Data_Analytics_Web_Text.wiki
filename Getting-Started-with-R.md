@@ -9,5 +9,5 @@ For **Windows**, download at http://cran.r-project.org/bin/windows/base/R-3.0.2-
 install by clicking on the downloaded package
 
 ***
-A simple example
+### A simple example
 After installing, you will have R software and a GUI interface (R.app) on your computer.
