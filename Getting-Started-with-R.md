@@ -8,6 +8,8 @@ install by clicking on the downloaded package
 For **Windows**, download at http://cran.r-project.org/bin/windows/base/R-3.0.2-win.exe
 install by clicking on the downloaded package
 
+You can also install [R studio](http://www.rstudio.com/), and IDE (interactive development environment) for R 
+
 ### A simple example
 After installing, you will have R and R Console (R.app) on your computer.
 
@@ -34,3 +36,4 @@ Below examples come from [John Fox's tutorial](http://socserv.mcmaster.ca/jfox/C
 > prestige #the prestige column
 > hist(prestige) #plot histogram of prestige
 > plot(income,education) #plot between income and education
+
