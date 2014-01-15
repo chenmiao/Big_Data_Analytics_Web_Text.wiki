@@ -15,8 +15,12 @@ After installing, you will have R and R Console (R.app) on your computer.
 In **Mac OS X**, you can find R Console in applications. Open it, and now you can do some R magic.
 
 Arithmetic operation
-`2*3`
+`2> 2*3
+[1] 6
+`
 
-`log(100, base=10)`
+`llog(100, base=10)
+[1] 2
+`
 
 
