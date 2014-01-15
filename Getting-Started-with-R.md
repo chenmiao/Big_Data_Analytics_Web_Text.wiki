@@ -12,7 +12,7 @@ install by clicking on the downloaded package
 After installing, you will have R and R Console (R.app) on your computer.
 
 In **Mac OS X**, you can find R Console in applications. Open it, and now you can do some R magic.
-Below examples come from [[http://socserv.mcmaster.ca/jfox/Courses/UCLA/index.html|John Fox's tutorial]] You can refer to the page for more scripts.
+Below examples come from [John Fox's tutorial](http://socserv.mcmaster.ca/jfox/Courses/UCLA/index.html) You can refer to the page for more scripts.
 
 > 2*3 #Arithmetic operation
 
