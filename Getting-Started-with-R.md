@@ -10,4 +10,7 @@ install by clicking on the downloaded package
 
 ***
 ### A simple example
-After installing, you will have R software and a GUI interface (R.app) on your computer.
+After installing, you will have R and R Console (R.app) on your computer.
+
+In Mac OS X, you can find R Console in applications. Open it, and now you can do some R magic.
+
