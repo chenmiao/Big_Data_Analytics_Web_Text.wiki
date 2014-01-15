@@ -14,8 +14,7 @@ After installing, you will have R and R Console (R.app) on your computer.
 
 In **Mac OS X**, you can find R Console in applications. Open it, and now you can do some R magic.
 
-Arithmetic operation
-> 2*3
+> 2*3 #Arithmetic operation
 
 > log(100, base=10)
 
@@ -23,6 +22,11 @@ Arithmetic operation
 
 > c(1,2,3,4)/2 #vectorized arithmetic
 
- x <- c(1,2,3,4) #variables
+> x <- c(1,2,3,4) #variables
 
+> y <- sqrt(x)
+
+> Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE) #read data from an url
+> Duncan
+> summary(Duncan)
 
