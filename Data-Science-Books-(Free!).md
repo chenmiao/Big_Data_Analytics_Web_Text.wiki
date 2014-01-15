@@ -1,0 +1,1 @@
+[An Introduction to Data Science](http://jsresearch.net/) Jeffrey Stanton, Syracuse University
