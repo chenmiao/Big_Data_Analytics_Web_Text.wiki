@@ -17,4 +17,6 @@ In **Mac OS X**, you can find R Console in applications. Open it, and now you ca
 Arithmetic operation
 `2*3`
 
+`log(100, base=10)`
+
 
