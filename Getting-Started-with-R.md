@@ -8,7 +8,6 @@ install by clicking on the downloaded package
 For **Windows**, download at http://cran.r-project.org/bin/windows/base/R-3.0.2-win.exe
 install by clicking on the downloaded package
 
-***
 ### A simple example
 After installing, you will have R and R Console (R.app) on your computer.
 
