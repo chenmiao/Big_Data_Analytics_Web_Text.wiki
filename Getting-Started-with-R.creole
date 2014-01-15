@@ -12,6 +12,7 @@ install by clicking on the downloaded package
 After installing, you will have R and R Console (R.app) on your computer.
 
 In **Mac OS X**, you can find R Console in applications. Open it, and now you can do some R magic.
+Below examples come from [[http://socserv.mcmaster.ca/jfox/Courses/UCLA/index.html|John Fox's tutorial]] You can refer to the page for more scripts.
 
 > 2*3 #Arithmetic operation
 
@@ -29,7 +30,7 @@ In **Mac OS X**, you can find R Console in applications. Open it, and now you ca
 > Duncan #show the data
 > summary(Duncan) #data summary
 
-> attach(Duncan)
+> attach(Duncan) #this makes it easy to call the columns
 > prestige #the prestige column
 > hist(prestige) #plot histogram of prestige
 > plot(income,education) #plot between income and education
