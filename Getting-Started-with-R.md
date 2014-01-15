@@ -27,6 +27,10 @@ In **Mac OS X**, you can find R Console in applications. Open it, and now you ca
 > y <- sqrt(x)
 
 > Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE) #read data from an url
-> Duncan
-> summary(Duncan)
+> Duncan #show the data
+> summary(Duncan) #data summary
 
+> attach(Duncan)
+> prestige #the prestige column
+> hist(prestige) #plot histogram of prestige
+> plot(income,education) #plot between income and education
