@@ -3,6 +3,11 @@ Save the .zip file in your local directory; choose the .csv format
 
 First of first, in practice, BACK UP the data before any operation.
 
+Play with the Duncan data
+Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE)
+attach(Duncan)
+plot(income,education)
+
 First, we need to read in the .csv files
 
 Use the .readcsv function, specify the parameters 
