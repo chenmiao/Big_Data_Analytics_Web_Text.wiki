@@ -19,6 +19,7 @@ draw some charts from the data, to help visualize and describe it
 
 
 References
+
 [1] R data import/export http://cran.r-project.org/doc/manuals/r-release/R-data.html
 [2] Auto mpg data set http://archive.ics.uci.edu/ml/machine-learning-databases/auto-mpg/
 [3] Climate change data set http://data.worldbank.org/topic/climate-change
