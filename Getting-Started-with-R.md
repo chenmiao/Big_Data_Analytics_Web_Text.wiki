@@ -18,7 +18,7 @@ Below examples come from [John Fox's tutorial](http://socserv.mcmaster.ca/jfox/C
 
 ```
 2*3 #Arithmetic operation
-```
+
 
 > log(100, base=10)
 
@@ -38,4 +38,4 @@ Below examples come from [John Fox's tutorial](http://socserv.mcmaster.ca/jfox/C
 > prestige #the prestige column
 > hist(prestige) #plot histogram of prestige
 > plot(income,education) #plot between income and education
-
+```
