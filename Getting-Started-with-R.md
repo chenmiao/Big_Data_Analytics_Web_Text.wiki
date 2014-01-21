@@ -43,4 +43,22 @@ Below examples come from [John Fox's tutorial](http://socserv.mcmaster.ca/jfox/C
 > v <- c(v1,v2) #combine v1,v2 to a new vector
 > v
 
+#use index to refer to an element in the vector
+> v1[2]
+
+#vector function
+> vec <- c(18, 1, 9, 7, 25, 36)
+> max(vec)  #max element
+[1] 36
+> mean(vec)  #mean
+[1] 16
+> prod(vec)  #product of the elements
+[1] 1020600
+> length(vec)  #get length of vector
+[1] 6
+> var(vec)  #variance
+[1] 168
+> sqrt(var(vec))  #standard deviation
+[1] 12.96148
+
 ```
