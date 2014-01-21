@@ -4,7 +4,7 @@ Save the .zip file in your local directory; choose the .csv format
 First of first, in practice, BACK UP the data before any operation.
 
 Play with the Duncan data
-```
+```r
 Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE)
 attach(Duncan)
 plot(income,education)
