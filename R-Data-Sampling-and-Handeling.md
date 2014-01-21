@@ -13,8 +13,7 @@ plot(income,education)
 First, we need to read in the .csv files
 
 ```
-#Use the readcsv function, specify the parameters#
-ClimateChange <- read.csv('dir/19_Topic_en_csv_v2.csv', header=TRUE, sep=",", quote = "\"", skip=2)
+ClimateChange <- read.csv('dir/19_Topic_en_csv_v2.csv', header=TRUE, sep=",", quote = "\"", skip=2) #Use the readcsv function, specify the parameters
 #header: we have header in the csv file
 #sep: field separator, default is white space
 #quote: the set of quoting characters. The string may contain sep ("," here), but actually "," is part of the string, #so it will help skip the sep, to avoid this string being split.
