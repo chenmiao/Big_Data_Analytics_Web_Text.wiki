@@ -37,4 +37,10 @@ Below examples come from [John Fox's tutorial](http://socserv.mcmaster.ca/jfox/C
 > prestige #the prestige column
 > hist(prestige) #plot histogram of prestige
 > plot(income,education) #plot between income and education
+
+> v1 <- c(1,2,3,4) #make a vector v1 of elements 1,2,3,4
+> v2 <- c(5,6,7) #make another vector v2 of elements 5,6,7
+> v <- c(v1,v2) #combine v1,v2 to a new vector
+> v
+
 ```
