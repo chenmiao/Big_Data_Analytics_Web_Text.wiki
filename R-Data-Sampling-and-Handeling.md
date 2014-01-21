@@ -20,7 +20,7 @@ First, we need to read in the .csv files
 #quote: the set of quoting characters. The string may contain sep ("," here), but actually "," is part of the string, #so it will help skip the sep, to avoid this string being split.
 #skip: number of rows to skip
 
-#check summary of the read-in data
+###heck summary of the read-in data
 summary(ClimateChange)
 
 #draw some charts from the data, to help visualize and describe it
