@@ -31,9 +31,10 @@ Data Sampling
 > s <- sample(1:20, 5)  #e.g. randomly select 5 students from 20 students
 #1:20  a vector whose elements are the population
 #5 the number of elements to be randomly selected
-
+> s  #view s
 
 ```
+
 References
 
 [1] R data import/export http://cran.r-project.org/doc/manuals/r-release/R-data.html
@@ -43,4 +44,5 @@ References
 [3] Climate change data set http://data.worldbank.org/topic/climate-change
 
 [4] Free sample data for testing http://www.briandunning.com/sample-data/
- 
+
+[5] http://www.stat.cmu.edu/~fienberg/Stat36-315/SomeFundamentalsofR.pdf 
