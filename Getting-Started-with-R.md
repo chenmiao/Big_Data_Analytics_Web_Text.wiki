@@ -17,8 +17,7 @@ In **Mac OS X**, you can find R Console in applications. Open it, and now you ca
 Below examples come from [John Fox's tutorial](http://socserv.mcmaster.ca/jfox/Courses/UCLA/index.html) You can refer to the page for more scripts.
 
 ```
-2*3 #Arithmetic operation
-
+> 2*3 #Arithmetic operation
 
 > log(100, base=10)
 
