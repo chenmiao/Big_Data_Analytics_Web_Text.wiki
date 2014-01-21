@@ -5,9 +5,9 @@ First of first, in practice, BACK UP the data before any operation.
 
 Play with the Duncan data
 ```
-Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE)
-attach(Duncan)
-plot(income,education)
+> Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE)
+> attach(Duncan)
+> plot(income,education)
 ```
 
 First, we need to read in the .csv files
@@ -20,7 +20,7 @@ First, we need to read in the .csv files
 #skip: number of rows to skip
 
 #Check summary of the read-in data
-summary(ClimateChange)
+> summary(ClimateChange)
 
 #draw some charts from the data, to help visualize and describe it
 ```
