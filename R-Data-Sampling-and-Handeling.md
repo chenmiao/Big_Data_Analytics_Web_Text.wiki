@@ -20,7 +20,7 @@ First, we need to read in the .csv files
 #quote: the set of quoting characters. The string may contain sep ("," here), but actually "," is part of the string, #so it will help skip the sep, to avoid this string being split.
 #skip: number of rows to skip
 
-###heck summary of the read-in data
+###Check summary of the read-in data
 summary(ClimateChange)
 
 #draw some charts from the data, to help visualize and describe it
@@ -29,7 +29,10 @@ summary(ClimateChange)
 References
 
 [1] R data import/export http://cran.r-project.org/doc/manuals/r-release/R-data.html
+
 [2] Auto mpg data set http://archive.ics.uci.edu/ml/machine-learning-databases/auto-mpg/
+
 [3] Climate change data set http://data.worldbank.org/topic/climate-change
+
 [4] Free sample data for testing http://www.briandunning.com/sample-data/
  
