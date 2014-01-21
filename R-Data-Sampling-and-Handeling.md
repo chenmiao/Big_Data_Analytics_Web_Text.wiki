@@ -4,7 +4,7 @@ Save the .zip file in your local directory; choose the .csv format
 First of first, in practice, BACK UP the data before any operation.
 
 Play with the Duncan data
-```.r
+```
 Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE)
 attach(Duncan)
 plot(income,education)
@@ -12,7 +12,7 @@ plot(income,education)
 
 First, we need to read in the .csv files
 
-```R
+```
 #Use the .readcsv function, specify the parameters 
 ClimateChange <- read.csv('dir/19_Topic_en_csv_v2.csv', header=TRUE, sep=",", quote = "\"", skip=2)
 #header: we have header in the csv file
