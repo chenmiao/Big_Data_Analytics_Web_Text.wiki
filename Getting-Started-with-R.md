@@ -46,7 +46,7 @@ Below examples come from [John Fox's tutorial](http://socserv.mcmaster.ca/jfox/C
 #use index to refer to an element in the vector
 > v1[2]
 
-#vector function
+#vector method
 > vec <- c(18, 1, 9, 7, 25, 36)
 > max(vec)  #max element
 [1] 36
