@@ -98,3 +98,5 @@ References
 [4] Free sample data for testing http://www.briandunning.com/sample-data/
 
 [5] http://www.stat.cmu.edu/~fienberg/Stat36-315/SomeFundamentalsofR.pdf 
+
+[6] R tutorial http://www.r-tutor.com/
