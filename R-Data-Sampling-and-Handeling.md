@@ -6,7 +6,10 @@ First of first, in practice, BACK UP the data before any operation.
 Play with the Duncan data
 ```
 > Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE) #load the data
+
 > attach(Duncan) #this makes it easy to call the columns
+#if not using this attach() method, you can do something like prestige <- Duncan$prestige
+
 > hist(prestige) #plot histogram of prestige
 > plot(income,education) #plot between income and education
 ```
@@ -32,6 +35,17 @@ Data Sampling
 #1:20  a vector whose elements are the population
 #5 the number of elements to be randomly selected
 > s  #view s
+
+#show first several rows
+> head(Duncan)
+
+#select some data instances from a data framework
+#select data instances (row) with income > 50
+> highincome <- Duncan[Duncan$income>50,]
+> highincome
+
+#select some data rows with type of 'prof'
+> Duncan[grep("prof",Duncan$type,ignore.case=T),]
 
 ```
 
