@@ -3,7 +3,7 @@ Save the .zip file in your local directory; choose the .csv format
 
 First of first, in practice, BACK UP the data before any operation.
 
-Play with the Duncan data
+Play with the Duncan data. Notes: Duncan is a data frame (a matrix with vectors of the same length), c(a,b,c) is something like a vector for concatenating
 ```
 > Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE) #load the data
 
@@ -48,9 +48,13 @@ More operations, quick ways to get insights of the data
 Data Sampling
 ```
 > s <- sample(1:20, 5)  #e.g. randomly select 5 students from 20 students
-#1:20  a vector whose elements are the population
+#1:20  a vector whose elements are the population, default replace=false
 #5 the number of elements to be randomly selected
 > s  #view s
+#this is the case of replacement being true
+> sample(1:20, 5, replace=TRUE)
+#a more intuitive example, e.g. when you want to pull out red/yellow/blue balls from a bag
+> sample(c("red","yellow","blue"), 7, replace=TRUE)
 
 #show first several rows
 > head(Duncan)
