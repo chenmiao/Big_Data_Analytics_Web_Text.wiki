@@ -55,6 +55,10 @@ Data Sampling
 #show first several rows
 > head(Duncan)
 
+#randomly select 10 rows from Duncan
+> randomduncan <- Duncan[sample(nrow(Duncan), 10), ]
+> randomduncan
+
 #select some data instances from a data framework
 #select data instances (row) with income > 50
 > highincome <- Duncan[Duncan$income>50,]
