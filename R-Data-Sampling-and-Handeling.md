@@ -13,6 +13,37 @@ Play with the Duncan data
 > hist(prestige) #plot histogram of prestige
 > plot(income,education) #plot between income and education
 ```
+More operations, quick ways to get insights of the data
+```
+#get the "prestige" column in the Duncan table
+> prestige <- Duncan$prestige
+> prestige
+
+#get range
+> range(prestige)
+
+#box plot, with quantile
+> boxplot(prestige)
+> boxplot(prestige, horizontal=TRUE)
+
+#quantitle of the data
+> quantile(prestige)
+
+#median
+> median(prestige)
+
+#need to install e1071 package to do skewness
+> install.packages('e1071')
+> library(e1071)
+> skewness(prestige)
+
+#give histogram some colors
+> hist(prestige, breaks=20, col="green")
+
+#get two columns out of Duncan data
+> Duncan[,c('prestige','income')]
+
+```
 
 Data Sampling
 ```
