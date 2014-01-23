@@ -1,0 +1,1 @@
+[Python for Data Science](http://blog.yhathq.com/posts/data-science-in-python-tutorial.html)
