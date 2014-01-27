@@ -49,5 +49,12 @@ Now given a person Smith with education score of 100, let's see the predicted in
 ```
 Interpreting the linear model
 ```
+#Coefficient of determination, or R2 R Squared 
+#it measures the proportion of total variation of outcomes explained by the regression model
+
 
 ```
+
+Resources
+
+[1] https://www.statsoft.com/Textbook/Multiple-Regression#cresidual
