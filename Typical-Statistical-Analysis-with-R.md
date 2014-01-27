@@ -1,19 +1,43 @@
 Use the Duncan data as example, read it into as a Data Frame
 
+```r
+> Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE)
+> attach(Duncan)
 ```
-Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE)
-```
-Simple regression. independent variable: education, dependent variable: income
-
+Simple regression. independent variable: education, dependent variable: income <br>
 We expect to get some formula like this: income=a*education+b
-```
+```r
 #first, let's plot a visual trend
-plot(Duncan$education, Duncan$income)
+> plot(education, income)
 
 #use linear regression model to figure out a, b
-> simplelm=lm(Duncan$income ~ Duncan$education, data=Duncan)
+#the procedure is to minimize the the sum of squared errors
+> simplelm=lm(income ~ education, data=Duncan)
 > simplelm
+Call:
+lm(formula = Duncan$income ~ Duncan$education, data = Duncan)
+
+Call:
+lm(formula = income ~ education, data = Duncan)
+
+Coefficients:
+(Intercept)    education  
+    10.6035       0.5949
  
 ```
+The regression is then income=0.5949*education+10.6035
 
+Now given a person Smith with education score of 100, let's see the income of this person from the regression result
+```r
+#get the coefficients from the linear model
+> coeffs=coefficients(simplelm)
+> coeffs
+(Intercept)   education 
+ 10.6034983   0.5948594 
 
+> eduSmith=100
+> incomeSmith=coeffs[1]+coeffs[2]*eduSmith
+> incomeSmith
+(Intercept) 
+   70.08944 
+```
