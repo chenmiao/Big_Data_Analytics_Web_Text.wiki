@@ -1,12 +1,12 @@
 Use the Duncan data as example, read it into as a Data Frame
 
-```r
+```python
 > Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE)
 > attach(Duncan)
 ```
 Simple regression. independent variable: education, dependent variable: income <br>
 We expect to get some formula like this: income=a*education+b
-```r
+```python
 #first, let's plot a visual trend
 > plot(education, income)
 
@@ -27,8 +27,8 @@ Coefficients:
 ```
 The regression is then income=0.5949*education+10.6035
 
-Now given a person Smith with education score of 100, let's see the income of this person from the regression result
-```r
+Now given a person Smith with education score of 100, let's see the predicted income of this person from the regression result
+```python
 #get the coefficients from the linear model
 > coeffs=coefficients(simplelm)
 > coeffs
@@ -40,4 +40,14 @@ Now given a person Smith with education score of 100, let's see the income of th
 > incomeSmith
 (Intercept) 
    70.08944 
+
+#Alternatively, instead of entering the coefficients manually, we can create a new data frame with the single education value of Smith, and apply predict() to it
+> newdata=data.frame(eduSmith=100)
+> predict(simplelm,newdata)
+       1 
+70.08944 
+```
+Interpreting the linear model
+```
+
 ```
