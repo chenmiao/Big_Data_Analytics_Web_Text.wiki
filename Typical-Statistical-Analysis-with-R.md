@@ -48,10 +48,32 @@ Now given a person Smith with education score of 100, let's see the predicted in
 70.08944 
 ```
 Interpreting the linear model
-```
-#Coefficient of determination, or R2 R Squared 
+```python
+#R Squared, or Coefficient of determination
 #it measures the proportion of total variation of outcomes explained by the regression model
+> summary(simplelm)$r.squared
+[1] 0.5249182
 
+#significance test: is education significantly related to income?
+> summary(simplelm)
+
+Call:
+lm(formula = income ~ education, data = Duncan)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-39.572 -11.346  -1.501   9.669  53.740 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  10.6035     5.1983   2.040   0.0475 *  
+education     0.5949     0.0863   6.893 1.84e-08 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 17.04 on 43 degrees of freedom
+Multiple R-squared:  0.5249,	Adjusted R-squared:  0.5139 
+F-statistic: 47.51 on 1 and 43 DF,  p-value: 1.84e-08
 
 ```
 
