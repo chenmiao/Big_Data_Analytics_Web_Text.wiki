@@ -54,6 +54,11 @@ Interpreting the linear model
 > summary(simplelm)$r.squared
 [1] 0.5249182
 
+#plot residual and the education variable
+> res=resid(simplelm)  #get residual vector
+> plot(education, res, ylab="residuals", xlab="education", main="Duncan")
+> abline(0,0)
+
 #significance test: is education significantly related to income?
 > summary(simplelm)
 
