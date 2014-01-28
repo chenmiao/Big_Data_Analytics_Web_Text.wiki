@@ -59,6 +59,11 @@ Interpreting the linear model
 > plot(education, res, ylab="residuals", xlab="education", main="Duncan")
 > abline(0,0)  #it adds a straight line to the plot
 
+#plot standardized residual with the normal distribution, to see if error is normally distributed
+> strres=rstandard(simplelm)  #get standardized residuals
+> qqnorm(strres, ylab="standardized residuals", xlab="normal scores", main="
++        Duncan")  #plot it with normal distribution
+
 #significance test: is education significantly related to income?
 > summary(simplelm)
 
