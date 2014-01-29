@@ -14,8 +14,6 @@ We expect to get some formula like this: income=a*education+b
 #the procedure is to minimize the the sum of squared errors
 > simplelm=lm(income ~ education, data=Duncan)
 > simplelm
-Call:
-lm(formula = Duncan$income ~ Duncan$education, data = Duncan)
 
 Call:
 lm(formula = income ~ education, data = Duncan)
