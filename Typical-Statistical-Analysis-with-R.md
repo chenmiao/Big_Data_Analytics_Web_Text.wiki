@@ -113,12 +113,12 @@ Here we use a subset of the IFRI (International Forestry Resources and Instituti
 variables likely to be dependent variables: zliv,zbio <br>
 variable likely to be independent variables: livcar1,ownstate,distance,sadmin,rulematch,lnfsize<br>
 The data can be downloaded here http://www.ifriresearch.net/resources/data/ choosing the Data-set: ‘Carbon storage and livelihoods’ download
-```
+```python
 #load the IFRI data set in your local directory
 > ifri <- read.csv ('ifri_car_liv.csv', header=TRUE, sep=",",quote="\"")
 #run a 2-sample t test. 
 #the syntax t.test(y ~ x) is that y is the numeric variable, and x indicates sample group
-t.test(zliv ~ rulematch)
+> t.test(zliv ~ rulematch)
 
 ```
 Resources
