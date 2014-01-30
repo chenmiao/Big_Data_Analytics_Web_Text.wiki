@@ -4,7 +4,8 @@ Use the Duncan data as example, read it into as a Data Frame
 > Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE)
 > attach(Duncan)
 ```
-Simple regression. independent variable: education, dependent variable: income <br>
+Simple regression <br>
+independent variable: education, dependent variable: income <br>
 We expect to get some formula like this: income=a*education+b
 ```python
 #first, let's plot a visual trend
@@ -84,7 +85,7 @@ Multiple R-squared:  0.5249,	Adjusted R-squared:  0.5139
 F-statistic: 47.51 on 1 and 43 DF,  p-value: 1.84e-08
 
 ```
-Multiple Regression
+### Multiple Regression
 ```
 > multilm <- lm(prestige ~ education + income, data=Duncan)  #fit the model
 > summary(multilm)
@@ -108,7 +109,7 @@ Residual standard error: 13.37 on 42 degrees of freedom
 Multiple R-squared:  0.8282,	Adjusted R-squared:   0.82 
 F-statistic: 101.2 on 2 and 42 DF,  p-value: < 2.2e-16
 ```
-student t test<br>
+### Student t test<br>
 Here we use a subset of the IFRI (International Forestry Resources and Institutions) data set<br>
 variables likely to be dependent variables: zliv,zbio <br>
 variable likely to be independent variables: livcar1,ownstate,distance,sadmin,rulematch,lnfsize<br>
