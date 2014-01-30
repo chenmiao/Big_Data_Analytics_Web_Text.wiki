@@ -75,6 +75,7 @@ Data Normalization
 ```python
 #calculate z-score for a variable, to "standardize" the variable. The z-scored variable has mean=0, SD=1
 #(SD=standard deviation). It makes comparing "apples" and "oranges" easier by putting variables on a same scale.
+# z score=(raw value - mean)/sd
 > scale(Duncan$education)
 
 ```
