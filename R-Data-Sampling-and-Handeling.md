@@ -4,7 +4,7 @@ Save the .zip file in your local directory; choose the .csv format
 First of first, in practice, BACK UP the data before any operation.
 
 Play with the Duncan data. Notes: Duncan is a data frame (a matrix with vectors of the same length), c(a,b,c) is something like a vector for concatenating
-```
+```python
 > Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE) #load the data
 
 > attach(Duncan) #this makes it easy to call the columns
@@ -14,7 +14,7 @@ Play with the Duncan data. Notes: Duncan is a data frame (a matrix with vectors 
 > plot(income,education) #plot between income and education
 ```
 More operations, quick ways to get insights of the data
-```
+```python
 #get the "prestige" column in the Duncan table
 > prestige <- Duncan$prestige
 > prestige
@@ -46,7 +46,7 @@ More operations, quick ways to get insights of the data
 ```
 
 Data Sampling
-```
+```python
 > s <- sample(1:20, 5)  #e.g. randomly select 5 students from 20 students
 #1:20  a vector whose elements are the population, default replace=false
 #5 the number of elements to be randomly selected
@@ -74,14 +74,14 @@ Data Sampling
 Data Normalization
 ```python
 #calculate z-score for a variable, to "standardize" the variable. The z-scored variable has mean=0, SD=1
-(SD=standard deviation). It makes comparing "apples" and "oranges" easier by putting variables on a same scale.
+#(SD=standard deviation). It makes comparing "apples" and "oranges" easier by putting variables on a same scale.
 >scale(Duncan$education)
 
 ```
 
 Class exercise, play with the Climate Change data from World Bank
 
-```
+```python
 #Use the readcsv method, specify the parameters
 > ClimateChange <- read.csv('dir/19_Topic_en_csv_v2.csv', header=TRUE, sep=",", quote = "\"", skip=2)
 #header: we have header in the csv file
