@@ -71,6 +71,14 @@ Data Sampling
 #select some data rows with type of 'prof'
 > Duncan[grep("prof",Duncan$type,ignore.case=T),]
 ```
+Data Normalization
+```python
+#calculate z-score for a variable, to "standardize" the variable. The z-scored variable has mean=0, SD=1
+(SD=standard deviation). It makes comparing "apples" and "oranges" easier by putting variables on a same scale.
+>scale(Duncan$education)
+
+```
+
 Class exercise, play with the Climate Change data from World Bank
 
 ```
