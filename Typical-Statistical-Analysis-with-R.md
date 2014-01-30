@@ -4,8 +4,8 @@ Use the Duncan data as example, read it into as a Data Frame
 > Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE)
 > attach(Duncan)
 ```
-Simple regression <br>
-independent variable: education, dependent variable: income <br>
+### Simple regression <br>
+independent variable: education; dependent variable: income <br>
 We expect to get some formula like this: income=a*education+b
 ```python
 #first, let's plot a visual trend
@@ -46,7 +46,7 @@ Now given a person Smith with education score of 100, let's see the predicted in
        1 
 70.08944 
 ```
-Interpreting the linear model
+### Interpreting the linear model
 ```python
 #R Squared, or Coefficient of determination
 #it measures the proportion of total variation of outcomes explained by the regression model
