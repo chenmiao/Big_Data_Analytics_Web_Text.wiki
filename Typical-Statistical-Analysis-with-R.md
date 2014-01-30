@@ -87,7 +87,39 @@ F-statistic: 47.51 on 1 and 43 DF,  p-value: 1.84e-08
 Multiple Regression
 ```
 > multilm <- lm(prestige ~ education + income, data=Duncan)  #fit the model
-> multilm
+> summary(multilm)
+
+Call:
+lm(formula = prestige ~ education + income, data = Duncan)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-29.538  -6.417   0.655   6.605  34.641 
+
+Coefficients:
+            Estimate Std. Error t value Pr(>|t|)    
+(Intercept) -6.06466    4.27194  -1.420    0.163    
+education    0.54583    0.09825   5.555 1.73e-06 ***
+income       0.59873    0.11967   5.003 1.05e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 13.37 on 42 degrees of freedom
+Multiple R-squared:  0.8282,	Adjusted R-squared:   0.82 
+F-statistic: 101.2 on 2 and 42 DF,  p-value: < 2.2e-16
+```
+student t test<br>
+Here we use a subset of the IFRI (International Forestry Resources and Institutions) data set<br>
+variables likely to be dependent variables: zliv,zbio <br>
+variable likely to be independent variables: livcar1,ownstate,distance,sadmin,rulematch,lnfsize<br>
+The data can be downloaded here http://www.ifriresearch.net/resources/data/ choosing the Data-set: ‘Carbon storage and livelihoods’ download
+```
+#load the IFRI data set in your local directory
+> ifri <- read.csv ('ifri_car_liv.csv', header=TRUE, sep=",",quote="\"")
+#run a 2-sample t test. 
+#the syntax t.test(y ~ x) is that y is the numeric variable, and x indicates sample group
+t.test(zliv ~ rulematch)
+
 ```
 Resources
 
