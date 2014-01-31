@@ -128,7 +128,7 @@ It also indicates, for running t-test, first we need to be clear what TWO groups
 ### ANOVA (Analysis for Covariance) test<br>
 The rulematch variable has 2 values, but how about there are 3 or 4 or more possible values for a variable? In such case, we need to run ANOVA to see whether there is significant differences between the means.
 The livecar1 and distance variables meet this condition since they have 4 and 3 values respectively.
-```
+```python
 #we use distance variable as the variable for indicating group information of an instance
 #that is, whether the mean differences are significant between group(distance=1), group(distance=2), group(distance=3)
 > anovaModel = aov(zliv ~ distance, data=ifri)
