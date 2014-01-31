@@ -152,6 +152,22 @@ Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’
 ```
 This is also one-way ANOVA because we have one variable, distance, for grouping the instances here.
 
+The above results tell us about significance of difference, but not the difference between pairs of groups. To obtain such information, we can do a pairwise t test.
+```
+> pairwise.t.test(zliv, distance, p.adjust="bonferroni")
+
+	Pairwise comparisons using t tests with pooled SD 
+
+data:  zliv and distance 
+
+  1      2     
+2 0.0043 -     
+3 0.0597 1.0000
+
+P value adjustment method: bonferroni
+```
+
 Resources
 
 [1] http://www.r-tutor.com/elementary-statistics/simple-linear-regression
+[2] tutorial to ANOVA http://www.stat.columbia.edu/~martin/W2024/R3.pdf
