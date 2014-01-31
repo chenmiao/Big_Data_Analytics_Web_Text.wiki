@@ -59,5 +59,5 @@ P value adjustment method: bonferroni
 
 Resources
 
-[1] http://www.r-tutor.com/elementary-statistics/simple-linear-regression
+[1] http://www.r-tutor.com/elementary-statistics/simple-linear-regression<br>
 [2] tutorial to ANOVA http://www.stat.columbia.edu/~martin/W2024/R3.pdf
