@@ -133,6 +133,7 @@ The livecar1 and distance variables meet this condition since they have 4 and 3 
 #that is, whether the mean differences are significant between group(distance=1), group(distance=2), group(distance=3)
 > anovaModel = aov(zliv ~ distance, data=ifri)
 > summary(anovaModel)
+> > 
             Df Sum Sq Mean Sq F value   Pr(>F)    
 distance     1   9.36   9.362   12.89 0.000576 ***
 Residuals   78  56.66   0.726                     
