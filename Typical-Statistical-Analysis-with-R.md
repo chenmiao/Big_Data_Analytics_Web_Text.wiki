@@ -86,7 +86,7 @@ F-statistic: 47.51 on 1 and 43 DF,  p-value: 1.84e-08
 
 ```
 ### Multiple Regression
-```
+```python
 > multilm <- lm(prestige ~ education + income, data=Duncan)  #fit the model
 > summary(multilm)
 
