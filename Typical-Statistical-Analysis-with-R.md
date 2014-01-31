@@ -118,6 +118,8 @@ The data can be downloaded here http://www.ifriresearch.net/resources/data/ choo
 ```python
 #load the IFRI data set in your local directory
 > ifri <- read.csv ('ifri_car_liv.csv', header=TRUE, sep=",",quote="\"")
+#we first visually examine zliv values in different rulematch groups
+> plot(zliv ~ rulematch, data=ifri)
 #run a 2-sample t test. 
 #the syntax t.test(y ~ x) is that y is the numeric variable, and x indicates sample group
 > t.test(zliv ~ rulematch)
