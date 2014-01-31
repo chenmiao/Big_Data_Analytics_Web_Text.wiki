@@ -131,7 +131,7 @@ The livecar1 and distance variables meet this condition since they have 4 and 3 
 
 Below we use distance variable as the variable for indicating group information of an instance. Let's first plot zliv of the 3 groups
 ```python
-plot(zliv ~ distance, data=ifri)
+> plot(zliv ~ distance, data=ifri)
 ```
 This allows you have some visual idea of difference between groups. Then do ANOVA analysis.
 ```python
