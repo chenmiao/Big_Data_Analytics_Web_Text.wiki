@@ -5,7 +5,9 @@ Use the Duncan data as example, read it into as a Data Frame
 > attach(Duncan)
 ```
 ### Simple regression <br>
-independent variable: education; dependent variable: income <br>
+* independent variable: education; <br>
+* dependent variable: income <br>
+
 We expect to get some formula like this: income=a*education+b
 ```python
 #first, let's plot a visual trend
