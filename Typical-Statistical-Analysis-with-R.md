@@ -120,6 +120,15 @@ The data can be downloaded here http://www.ifriresearch.net/resources/data/ choo
 #run a 2-sample t test. 
 #the syntax t.test(y ~ x) is that y is the numeric variable, and x indicates sample group
 > t.test(zliv ~ rulematch)
+```
+Note that variable rulematch is binary with values of either 0 or 1, so we are comparing<br>
+(means of zliv whose values are 0)  vs.  (means of zliv whose values are 1)<br>
+It also indicates, for running t-test, first we need to be clear what TWO groups are out there for this analysis.
+### ANOVA (Analysis for Covariance) test<br>
+The rulematch variable has 2 values, but how about there are 3 or 4 or more possible values for a variable? In such case, we need to run ANOVA to see whether there is significant differences between the means.
+```
+
+
 
 ```
 Resources
