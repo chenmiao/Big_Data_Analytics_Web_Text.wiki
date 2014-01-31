@@ -111,8 +111,8 @@ F-statistic: 101.2 on 2 and 42 DF,  p-value: < 2.2e-16
 ```
 ### Student t test<br>
 Here we use a subset of the IFRI (International Forestry Resources and Institutions) data set<br>
-variables likely to be dependent variables: zliv,zbio <br>
-variable likely to be independent variables: livcar1,ownstate,distance,sadmin,rulematch,lnfsize<br>
+* variables likely to be dependent variables: zliv,zbio <br>
+* variable likely to be independent variables: livcar1,ownstate,distance,sadmin,rulematch,lnfsize<br>
 The data can be downloaded here http://www.ifriresearch.net/resources/data/ choosing the Data-set: ‘Carbon storage and livelihoods’ download
 ```python
 #load the IFRI data set in your local directory
