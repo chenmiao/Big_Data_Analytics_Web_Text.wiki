@@ -1,9 +1,10 @@
-### Student t test<br>
 Here we use a subset of the IFRI (International Forestry Resources and Institutions) data set<br>
 * variables likely to be dependent variables: zliv,zbio <br>
 * variable likely to be independent variables: livcar1,ownstate,distance,sadmin,rulematch,lnfsize <br>
 
 The data can be downloaded here http://www.ifriresearch.net/resources/data/ choosing the Data-set: ‘Carbon storage and livelihoods’ download
+
+### Student t-test<br>
 ```python
 #load the IFRI data set in your local directory
 > ifri <- read.csv ('ifri_car_liv.csv', header=TRUE, sep=",",quote="\"")
@@ -16,7 +17,7 @@ The data can be downloaded here http://www.ifriresearch.net/resources/data/ choo
 Note that variable rulematch is binary with values of either 0 or 1, so we are comparing<br>
 (means of zliv whose values are 0)  vs.  (means of zliv whose values are 1)<br>
 It also indicates, for running t-test, first we need to be clear what TWO groups are out there for this analysis.
-### ANOVA (Analysis for Covariance) test<br>
+### ANOVA (Analysis for Covariance)<br>
 The rulematch variable has 2 values, but how about there are 3 or 4 or more possible values for a variable? In such case, we need to run ANOVA to see whether there is significant differences between the means.
 The livecar1 and distance variables meet this condition since they have 4 and 3 values respectively.
 
