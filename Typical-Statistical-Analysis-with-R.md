@@ -128,6 +128,12 @@ It also indicates, for running t-test, first we need to be clear what TWO groups
 ### ANOVA (Analysis for Covariance) test<br>
 The rulematch variable has 2 values, but how about there are 3 or 4 or more possible values for a variable? In such case, we need to run ANOVA to see whether there is significant differences between the means.
 The livecar1 and distance variables meet this condition since they have 4 and 3 values respectively.
+
+Below we use distance variable as the variable for indicating group information of an instance. Let's first plot zliv of the 3 groups
+```python
+plot(zliv ~ distance, data=ifri)
+```
+This allows you have some visual idea of difference between groups. Then do ANOVA analysis.
 ```python
 #we use distance variable as the variable for indicating group information of an instance
 #that is, whether the mean differences are significant between group(distance=1), group(distance=2), group(distance=3)
@@ -142,6 +148,8 @@ Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’
 20 observations deleted due to missingness
 
 ```
+This is also one-way ANOVA because we have one variable, distance, for grouping the instances here.
+
 Resources
 
 [1] http://www.r-tutor.com/elementary-statistics/simple-linear-regression
