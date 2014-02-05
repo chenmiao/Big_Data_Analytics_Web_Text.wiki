@@ -42,7 +42,7 @@ Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’
 ```
 This is also one-way ANOVA because we have one variable, distance, for grouping the instances here.
 
-The above results tell us about significance of difference, but not the difference between pairs of groups. To obtain such information, we can do a pairwise t test.
+The above results tell us about significance of difference, but not the difference between pairs of groups. To obtain such information, we can do a pairwise t test, also called post-hoc test. We can use non adjusted p values, adjusted p values (bonferroni, Holm), or Tukey Honest Significant Differences test.
 ```python
 > pairwise.t.test(zliv, distance, p.adjust="bonferroni")
 
