@@ -94,7 +94,35 @@ $distance
 3-2 -0.3184852 -1.285339  0.648368976 0.7119695
 
 ```
+One Sample t-test<br>
+We're not using z-score test because we'd need standard deviation, but here we don't know population SD, so we use t distribution, thus doing a one sample t-test to see the confidence interval of population mean.
+```
+> t.test(zliv, mu=0.5)
 
+	One Sample t-test
+
+data:  zliv
+t = -3.5716, df = 79, p-value = 0.0006078
+alternative hypothesis: true mean is not equal to 0.5
+95 percent confidence interval:
+ -0.06850095  0.33838739
+sample estimates:
+mean of x 
+0.1349432 
+
+> t.test(zliv, mu=0)
+
+	One Sample t-test
+
+data:  zliv
+t = 1.3203, df = 79, p-value = 0.1906
+alternative hypothesis: true mean is not equal to 0
+95 percent confidence interval:
+ -0.06850095  0.33838739
+sample estimates:
+mean of x 
+0.1349432 
+```
 Resources
 
 [1] http://www.r-tutor.com/elementary-statistics/simple-linear-regression<br>
