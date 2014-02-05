@@ -24,7 +24,7 @@ Run the logistic regression model
 > summary(mylogit)
 ```
 Use the model to predict something given new independent variables
-```
+```python
 #create a new data frame, where gre and gap are the mean, and rank is from 1-4
 > newdata1 <- with(mydata, data.frame(gre = mean(gre), gpa = mean(gpa), rank = factor(1:4)))
 > newdata1
@@ -33,7 +33,7 @@ Use the model to predict something given new independent variables
 > newdata1
 ```
 Overall model significance, using chi-square significance
-```
+```python
 > with(mylogit, null.deviance - deviance)  #chi square
 > with(mylogit, df.null - df.residual)  #degree of freedom for the difference of the 2 models
 > with(mylogit, pchisq(null.deviance - deviance, df.null - df.residual, lower.tail = FALSE))  #p-value
