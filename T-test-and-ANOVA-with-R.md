@@ -127,4 +127,5 @@ mean of x
 Resources
 
 [1] http://www.r-tutor.com/elementary-statistics/simple-linear-regression<br>
-[2] tutorial to ANOVA http://www.stat.columbia.edu/~martin/W2024/R3.pdf
+[2] tutorial to ANOVA http://www.stat.columbia.edu/~martin/W2024/R3.pdf<br>
+[3] http://ww2.coastal.edu/kingw/statistics/R-tutorials/singlesample.html
