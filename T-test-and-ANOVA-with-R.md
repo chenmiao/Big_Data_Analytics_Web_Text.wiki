@@ -8,6 +8,9 @@ The data can be downloaded here http://www.ifriresearch.net/resources/data/ choo
 ```python
 #load the IFRI data set in your local directory
 > ifri <- read.csv ('ifri_car_liv.csv', header=TRUE, sep=",",quote="\"")
+> ifri$distance <- factor(ifri$distance) #this tells the distance variable is a factor
+> attach(ifri)
+
 #we first visually examine zliv values in different rulematch groups
 > plot(zliv ~ rulematch, data=ifri)
 #run a 2-sample t test. 
@@ -44,6 +47,16 @@ This is also one-way ANOVA because we have one variable, distance, for grouping 
 
 The above results tell us about significance of difference, but not the difference between pairs of groups. To obtain such information, we can do a pairwise t test, also called post-hoc test. We can use non adjusted p values, adjusted p values (bonferroni, Holm), or Tukey Honest Significant Differences test.
 ```python
+> pairwise.t.test(zliv, distance, p.adjust="none")
+
+	Pairwise comparisons using t tests with pooled SD 
+
+data:  zliv and distance 
+
+  1      2     
+2 0.0014 -     
+3 0.0199 0.4336
+
 > pairwise.t.test(zliv, distance, p.adjust="bonferroni")
 
 	Pairwise comparisons using t tests with pooled SD 
@@ -55,6 +68,31 @@ data:  zliv and distance
 3 0.0597 1.0000
 
 P value adjustment method: bonferroni
+
+> pairwise.t.test(zliv, distance, p.adjust="holm")
+
+	Pairwise comparisons using t tests with pooled SD 
+
+data:  zliv and distance 
+
+  1      2     
+2 0.0043 -     
+3 0.0398 0.4336
+
+P value adjustment method: holm 
+
+> TukeyHSD(anovaModel)
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = zliv ~ distance, data = ifri)
+
+$distance
+          diff       lwr          upr     p adj
+2-1 -0.6572576 -1.132670 -0.181845019 0.0040921
+3-1 -0.9757428 -1.956523  0.005036982 0.0514851
+3-2 -0.3184852 -1.285339  0.648368976 0.7119695
+
 ```
 
 Resources
