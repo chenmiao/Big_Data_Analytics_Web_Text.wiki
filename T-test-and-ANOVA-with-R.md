@@ -97,6 +97,7 @@ $distance
 One Sample t-test<br>
 We're not using z-score test because we'd need standard deviation, but here we don't know population SD, so we use t distribution, thus doing a one sample t-test to see the confidence interval of population mean.
 ```
+#null hypothesis: population mean mu=0.5
 > t.test(zliv, mu=0.5)
 
 	One Sample t-test
