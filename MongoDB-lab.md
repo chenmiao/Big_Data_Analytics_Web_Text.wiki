@@ -52,8 +52,8 @@ Then `show dbs` again. You should find the new database.
 7.Open another terminal to import two datasets to newDB:  
 a.Import `sales.json`: 
 ```
-bin/mongoimport -d newDB -c salesData --type json --file sales.json
-#create a new collection “salesData” in the DB “newDB”
+bin/mongoimport -d newDB -c sales --type json --file sales.json
+#create a new collection “sales” in the DB “newDB”
 ```
 b.Import `flight.csv` with headline 
 ```
