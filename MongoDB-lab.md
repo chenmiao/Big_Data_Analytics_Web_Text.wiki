@@ -94,7 +94,7 @@ db.stats()
 	"ok" : 1
 }
 ```
-10.	Show (search) the content (documents) of the sales collection. 
+10.Show (search) the content (documents) of the sales collection. 
 
 First query, returns all the documents in sales collection:   
 ```
