@@ -14,7 +14,8 @@ Standard deviation     46.1414273 13.97282935 9.81806510
 Proportion of Variance  0.8795231  0.08065548 0.03982144
 Cumulative Proportion   0.8795231  0.96017856 1.00000000
 ```
-examine PCA components
+examine PCA components<br>
+loadings is the matrix of variable loadings (i.e., a matrix whose columns contain the eigenvectors)
 ```python
 > pca $ loadings
 
