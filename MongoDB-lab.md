@@ -46,7 +46,8 @@ local	0.078125GB
 6.Create and switch to a new database newDB
 ```
 use newDB
-```. Then 
+```
+Then 
 ```
 show dbs
 ```
