@@ -22,27 +22,58 @@ Data example
 ```
 DEP_DELAY_NEW: minutes the flight delay from the “ORIGIN_AIRPORT_ID” to “DEST_AIRPORT_ID”. (0 means on time)
 
-3.Start MongoDB with commend from MongoDB folder (you need to create a DB folder): “bin/mongod --dbpath DB/” You may need “sudo bin/mongod --dbpath DB/”
-
-4.Open another terminal. Start Mongo: “bin/mongo” 
-
-5.In mongo terminal, “show dbs” (show existing DBs)<br>
-local	0.078125GB
-
-6.Create and switch to a new database newDB: “use newDB”. Then “show dbs” again. You should find the new database. 
-
-7.Open another terminal to import two datasets to newDB:
-a.Import “sales.json”: 
-“bin/mongoimport -d newDB -c salesData --type json --file sales.json”  
-(create a new collection “salesData” in the DB “newDB”). 
-b.Import “flight.csv” with headline: 
-“bin/mongoimport -d newDB -c flight --type csv --file flight.csv --headerline” 
-(create a new collection “flight” in the DB “newDB”). 
-
-8.Switch back to the mongo terminal, and show the existing collections “show collections”. (new sales and flight collections should be there.)
-
-9.Show DB statistics. “db.stats()” 
+3.Start MongoDB with commend from MongoDB folder (you need to create a DB folder): 
 ```
+bin/mongod --dbpath DB/
+```
+You may need 
+```
+sudo bin/mongod --dbpath DB/
+```
+
+4.Open another terminal. Start Mongo: 
+```
+bin/mongo
+```
+
+5.In mongo terminal, 
+```
+“show dbs” #show existing DBs
+
+local	0.078125GB
+```
+
+6.Create and switch to a new database newDB
+```
+use newDB
+```. Then 
+```
+show dbs
+```
+again. You should find the new database. 
+
+7.Open another terminal to import two datasets to newDB:<br>
+a.Import “sales.json”: 
+```
+bin/mongoimport -d newDB -c salesData --type json --file sales.json
+#create a new collection “salesData” in the DB “newDB”
+```
+b.Import “flight.csv” with headline 
+```
+bin/mongoimport -d newDB -c flight --type csv --file flight.csv --headerline
+#create a new collection “flight” in the DB “newDB”
+```
+
+8.Switch back to the mongo terminal, and show the existing collections 
+```
+show collections
+``` 
+(new sales and flight collections should be there.)
+
+9.Show DB statistics. 
+```
+db.stats()
+
 {
 	"db" : "newDB",
 	"collections" : 11,
@@ -64,8 +95,10 @@ b.Import “flight.csv” with headline:
 ```
 10.	Show (search) the content (documents) of the sales collection. 
 
-First query, returns all the documents in sales collection: “db.sales.find()”    
+First query, returns all the documents in sales collection:   
 ```
+db.sales.find()
+
 { "_id" : ObjectId("52f82a4c9162206f8f618fb7"), "cust_name" : "Liu", "ord_date" : ISODate("2011-11-14T05:00:00Z"), "price" : 25, "items" : [ 	{ 	"itemID" : "mmm", 	"qty" : 5, 	"price" : 2.5 }, 	{ 	"itemID" : "nnn", 	"qty" : 5, 	"price" : 2.5 } ] }
 { "_id" : ObjectId("52f82a4f9162206f8f618fb8"), "cust_name" : "Miao", "ord_date" : ISODate("2011-11-02T04:00:00Z"), "price" : 16, "items" : [ 	{ 	"itemID" : "aaa", 	"qty" : 3, 	"price" : 2 }, 	{ 	"itemID" : "nnn", 	"qty" : 4, 	"price" : 2.5 } ] }
 { "_id" : ObjectId("52f82a519162206f8f618fb9"), "cust_name" : "Liu", "ord_date" : ISODate("2012-12-14T05:00:00Z"), "price" : 50, "items" : [ 	{ 	"itemID" : "mmm", 	"qty" : 10, 	"price" : 2.5 }, 	{ 	"itemID" : "nnn", 	"qty" : 10, 	"price" : 2.5 } ] }
@@ -73,14 +106,18 @@ First query, returns all the documents in sales collection: “db.sales.find()�
 { "_id" : ObjectId("52f82a569162206f8f618fbb"), "cust_name" : "Liu", "ord_date" : ISODate("2010-09-20T04:00:00Z"), "price" : 29, "items" : [ 	{ 	"itemID" : "jjj", 	"qty" : 3, 	"price" : 8 }, 	{ 	"itemID" : "nnn", 	"qty" : 2, 	"price" : 2.5 } ] }
 
 ```
-Second query, returns all the documents in sales collection where cust_name = “Miao”: “db.sales.find({cust_name: "Miao"})”
+Second query, returns all the documents in sales collection where cust_name = “Miao”:
 ```
+db.sales.find({cust_name: "Miao"})
+
 { "_id" : ObjectId("52f82a4f9162206f8f618fb8"), "cust_name" : "Miao", "ord_date" : ISODate("2011-11-02T04:00:00Z"), "price" : 16, "items" : [ 	{ 	"itemID" : "aaa", 	"qty" : 3, 	"price" : 2 }, 	{ 	"itemID" : "nnn", 	"qty" : 4, 	"price" : 2.5 } ] }
 { "_id" : ObjectId("52f82a539162206f8f618fba"), "cust_name" : "Miao", "ord_date" : ISODate("2011-01-01T05:00:00Z"), "price" : 18.5, "items" : [ 	{ 	"itemID" : "mmm", 	"qty" : 1, "price" : 2.5 }, 	{ 	"itemID" : "jjj", 	"qty" : 2, 	"price" : 8 } ] }
 
 ```
-Third query, returns all the documents in sales collection where cust_name = “Liu” and price larger than $25; result sort by price descending: “db.sales.find({cust_name: "Liu", price: {$gt: 25}}).sort({price: -1})”
+Third query, returns all the documents in sales collection where cust_name = “Liu” and price larger than $25; result sort by price descending: 
 ```
+db.sales.find({cust_name: "Liu", price: {$gt: 25}}).sort({price: -1})
+
 { "_id" : ObjectId("52f82a519162206f8f618fb9"), "cust_name" : "Liu", "ord_date" : ISODate("2012-12-14T05:00:00Z"), "price" : 50, "items" : [ 	{ 	"itemID" : "mmm", 	"qty" : 10, 	"price" : 2.5 }, 	{ 	"itemID" : "nnn", 	"qty" : 10, 	"price" : 2.5 } ] }
 { "_id" : ObjectId("52f82a569162206f8f618fbb"), "cust_name" : "Liu", "ord_date" : ISODate("2010-09-20T04:00:00Z"), "price" : 29, "items" : [ 	{ 	"itemID" : "jjj", 	"qty" : 3, 	"price" : 8 }, 	{ 	"itemID" : "nnn", 	"qty" : 2, 	"price" : 2.5 } ] }
 
