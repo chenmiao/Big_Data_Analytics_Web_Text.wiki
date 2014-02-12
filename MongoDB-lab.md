@@ -1,4 +1,4 @@
-1.Download the JSON format test data “sales.json”  (sales data for customers)<br>
+1.Download the JSON format test data “sales.json”  (sales data for customers)  
 Data example:
 ```json
 { "_id" : { "$oid" : "52f82a4c9162206f8f618fb7" }, 
@@ -10,9 +10,9 @@ Data example:
 		{ "itemID" : "nnn", "qty" : 5, "price" : 2.5 } ] 
 }
 ```
-Note that “item” is embedded documents. <br>
+Note that `"item"` is embedded documents.  
 
-2.Download the CVS format test data “flight.csv”   (flight delay dataset, with headline) <br>
+2.Download the CVS format test data “flight.csv”   (flight delay dataset, with headline)  
 
 Data example
 ```
@@ -20,9 +20,9 @@ Data example
 10135,1013503,30135,11433,1143302,31295,0.00,
 10135,1013503,30135,11433,1143302,31295,132.00,
 ```
-DEP_DELAY_NEW: minutes the flight delay from the “ORIGIN_AIRPORT_ID” to “DEST_AIRPORT_ID”. (0 means on time)
+`DEP_DELAY_NEW`: minutes the flight delay from the `"ORIGIN_AIRPORT_ID"` to `"DEST_AIRPORT_ID"`. (0 means on time)
 
-3.Start MongoDB with commend from MongoDB folder (you need to create a DB folder): 
+3.Start MongoDB with commend from MongoDB folder (you need to create a DB folder):  
 ```
 bin/mongod --dbpath DB/
 ```
@@ -47,31 +47,27 @@ local	0.078125GB
 ```
 use newDB
 ```
-Then 
-```
-show dbs
-```
-again. You should find the new database. 
+Then `show dbs` again. You should find the new database. 
 
-7.Open another terminal to import two datasets to newDB:<br>
-a.Import “sales.json”: 
+7.Open another terminal to import two datasets to newDB:  
+a.Import `sales.json`: 
 ```
 bin/mongoimport -d newDB -c salesData --type json --file sales.json
 #create a new collection “salesData” in the DB “newDB”
 ```
-b.Import “flight.csv” with headline 
+b.Import `flight.csv` with headline 
 ```
 bin/mongoimport -d newDB -c flight --type csv --file flight.csv --headerline
 #create a new collection “flight” in the DB “newDB”
 ```
 
-8.Switch back to the mongo terminal, and show the existing collections 
+8.Switch back to the mongo terminal, and show the existing collections  
 ```
 show collections
 ``` 
 (new sales and flight collections should be there.)
 
-9.Show DB statistics. 
+9.Show DB statistics.  
 ```
 db.stats()
 
@@ -94,7 +90,7 @@ db.stats()
 	"ok" : 1
 }
 ```
-10.Show (search) the content (documents) of the sales collection. 
+10.Show (search) the content (documents) of the sales collection.  
 
 First query, returns all the documents in sales collection:   
 ```
@@ -153,7 +149,8 @@ db.sales.group ( {
 ]
 
 ```
-12.For sales collection, aggregate price (to sum) for each order date, where cust_name = “Liu”
+
+12.For sales collection, aggregate price (to sum) for each order date, where cust_name = “Liu”  
 ```
 db.sales.aggregate (
  { $match : { cust_name: "Liu" }},
@@ -179,8 +176,9 @@ db.sales.aggregate (
 }
 
 ```
-Please interpret this result. 
-13.Experience MapReduce with MongoDB. Map function key = customer name; value = price. Reduce sum prices for each customer. Result will be printed in a new collection named customers_total. 
+Please interpret this result.  
+
+13.Experience MapReduce with MongoDB. Map function key = customer name; value = price. Reduce sum prices for each customer. Result will be printed in a new collection named `customers_total`. 
 ```
 db.sales.mapReduce (
 		function() { emit( this.cust_name, this.price )},
@@ -212,7 +210,7 @@ db.customers_total.find()
 { "_id" : "Miao", "value" : 34.5 }
 
 ```
-14.For flight collection, group by ORIGIN_AIRPORT_ID, and show distinct ORIGIN_AIRPORT_ID list: ```
+14.For flight collection, group by `ORIGIN_AIRPORT_ID`, and show distinct `ORIGIN_AIRPORT_ID` list:
 ```
 db.flight.distinct("ORIGIN_AIRPORT_ID")
 
@@ -226,9 +224,7 @@ db.flight.distinct("ORIGIN_AIRPORT_ID")
 	……
 ]
 ```
-15.For flight collection, group by ORIGIN_AIRPORT_ID, and show distinct ORIGIN_AIRPORT_ID list: “db.flight.distinct("ORIGIN_AIRPORT_ID")” 
-
-Explain the following query: 
+15.Explain the following query: 
 ```
 db.flight.group( {
  	key: {DEST_AIRPORT_ID:1},
@@ -265,9 +261,11 @@ db.flight.group( {
 ]
 
 ```
-Test Index. 
+16.Test Index.  
 First, we will search the flight collection with the following query:
+```
 db.flight.find({ORIGIN_AIRPORT_ID: 10135})
+```
 
 You will get a large number of results.
 Let’s ask MongoDB to explain this query for us:
@@ -295,8 +293,10 @@ db.flight.find({ORIGIN_AIRPORT_ID: 10135}).explain()
 ```
 You should get the above result. Which means, we are using “BasicCusor” to search the flight collection. While we get 300 results from this query, the actual number of search is 509,519 (nscannedObjects, all the documents in the flight collection). The total time for executing this query (in my machine) is 229 millis. 
 
-Let’s try to improve the search performance by creating an index for field ORIGIN_AIRPORT_ID:
+Let’s try to improve the search performance by creating an index for field `ORIGIN_AIRPORT_ID`:
+```
 db.flight.ensureIndex({ORIGIN_AIRPORT_ID: 1})
+```
 
 Then, please test the same query again:
 ```
