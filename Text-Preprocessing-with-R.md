@@ -80,7 +80,7 @@ colnames(tdm)
 ```
 
 Weighting of the term-document matrix
-```
+```python
 #supply some parameters for the weighting method, using the SMART system standard
 weightedtdm <- TermDocumentMatrix(sci.electr.train, control=list(removePunctuation=TRUE, stopwords=TRUE, weighting=function(x) weightSMART(x,spec="ntc")))
 #examine the term-document matrix
