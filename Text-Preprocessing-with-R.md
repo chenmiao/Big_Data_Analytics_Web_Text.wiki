@@ -44,3 +44,26 @@ sci.electr.train.p[[1]]
 #you can use help(funcationName), e.g. help(tolower), to find out details/documentation of a particular function
 help(tolower)
 ```
+
+Turn the corpus into Term-Document-Matrix
+```python
+tdm <- TermDocumentMatrix (sci.electr.train.p)
+
+#inspect part of the term-document matrix, a submatrix
+inspect(tdm[1:20, 1:100])
+
+#compute document dissimilarity based on the term-document matrix, need to install the proxy package
+install.packages('proxy')
+require('proxy')
+dis=dissimilarity(tdm, method="cosine")
+
+#find associated terms given a term
+findAssocs(tdm, "science",0.3)
+#this returns terms having correlations of larger than 0.3 with term "science"
+
+#find frequent terms
+#this returns terms occurring between [10,15] times in the corpus
+findFreqTerms (tdm, 10,15)
+#this returns terms occurring 11 times in the corpus
+findFreqTerms (tdm, 11,11)
+```
