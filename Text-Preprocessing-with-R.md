@@ -1,15 +1,15 @@
 Use the R TM package
 
-Download the 20 newsgroup data set on this page http://qwone.com/~jason/20Newsgroups/ get the 20news-bydate.tar.gz file
+Download the 20 newsgroup data set on this page http://qwone.com/~jason/20Newsgroups/ get the 20news-bydate.tar.gz file. It's an important standard corpus for text mining.
 
 ```python
 #install these packages first
->install.packages('tm')
->install.packages('SnowballC')
+install.packages('tm')
+install.packages('SnowballC')
 
 #load these libraries
->require('tm')
->require('SnowballC')
+require('tm')
+require('SnowballC')
 ```
 
 Then we read in the text files into the Corpus Object
@@ -17,5 +17,30 @@ Then we read in the text files into the Corpus Object
 #specify where is the directory of the files. Note we're assuming the dir has only file, no subdirectory
 #the folder we use is 20news-bydate/20news-bydate-train/sci.electronics/
 folderdir="fill in the file dir here"
+#load the corpus. Note there are multiple options for reader, e.g. readXML, readDOC, check available readers by using getReaders() function
+sci.electr.train <- Corpus(DirSource(folderdir, encoding = "UTF-8"), readerControl=list(reader=readPlain,language="en"))
+#check the corpus
+sci.electr.train
+inspect(sci.electr.train)
+#display text of the 1st document
+sci.electr.train[[1]]
 
+#if you want to read a directory recursively, then you need to specify the parameter recursive to true. For example, we are reading everything under the 20news-bydate/ directory.
+all <- Corpus(DirSource("The directory of 20news-bydate folder", encoding = "UTF-8", recursive=TRUE), readerControl=list(reader=readPlain,language="en"))
+```
+
+Now that we have the corpus, we can do some preprocessing using tm_map function. It uses 2 parameters: one is the Corpus object on which you want to transform or preprocess, the other is the transformation function. It is convenient so that you don't need to loop through each document
+
+```python
+#change text to lower cases
+sci.electr.train.p <- tm_map (sci.electr.train, tolower)
+#remove punctuations
+sci.electr.train.p <- tm_map (sci.electr.train.p, removePunctuation)
+#strip extra whitespaces
+sci.electr.train.p <- tm_map (sci.electr.train.p, stripWhitespace)
+#examine the 1st document after transformation
+sci.electr.train.p[[1]]
+
+#you can use help(funcationName), e.g. help(tolower), to find out details/documentation of a particular function
+help(tolower)
 ```
