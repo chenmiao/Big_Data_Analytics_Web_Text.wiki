@@ -38,6 +38,8 @@ sci.electr.train.p <- tm_map (sci.electr.train, tolower)
 sci.electr.train.p <- tm_map (sci.electr.train.p, removePunctuation)
 #strip extra whitespaces
 sci.electr.train.p <- tm_map (sci.electr.train.p, stripWhitespace)
+#apply porter stemmer
+sci.electr.train.p <- tm_map (sci.electr.train.p, stemDocument)
 #examine the 1st document after transformation
 sci.electr.train.p[[1]]
 
@@ -66,4 +68,27 @@ findAssocs(tdm, "science",0.3)
 findFreqTerms (tdm, 10,15)
 #this returns terms occurring 11 times in the corpus
 findFreqTerms (tdm, 11,11)
+```
+
+Corpus object comes with metadata for corpus and documents
+```python
+meta(sci.electr.train.p)
+meta(sci.electr.train.p[[1]])
+DublinCore(sci.electr.train.p[[1]])
+rownames(tdm)
+colnames(tdm)
+```
+
+Weighting of the term-document matrix
+```
+#supply some parameters for the weighting method, using the SMART system standard
+weightedtdm <- TermDocumentMatrix(sci.electr.train, control=list(removePunctuation=TRUE, stopwords=TRUE, weighting=function(x) weightSMART(x,spec="ntc")))
+#examine the term-document matrix
+weightedtdm
+
+#or do Tfidf weighting this way
+tfidfTDM <- weightTfIdf(tdm)
+tfidfTDM
+inspect(tfidfTDM[1:20, 1:20])
+
 ```
