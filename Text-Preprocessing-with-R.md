@@ -78,11 +78,22 @@ findFreqTerms (tdm, 11,11)
 
 Corpus object comes with metadata for corpus and documents
 ```python
-meta(sci.electr.train.p)
-meta(sci.electr.train.p[[1]])
+meta(sci.electr.train.p, type="corpus")  #corpus metadata
+meta(sci.electr.train.p[[1]], type="TextDocument") #text document metadata
 DublinCore(sci.electr.train.p[[1]])
 rownames(tdm)
 colnames(tdm)
+
+#use the "crude" data set that comes with the TM package
+data("crude") #load it
+crude #examine a bit
+
+meta(crude, type="corpus") #corpus metadata
+meta(crude[[1]], type="TextDocument") #metadata of its 1st text document, see what metadata fields it has?
+
+DublinCore(crude[[1]]) #see its DublinCore metadata
+#write a value to the "Creator" field. the "Creator" field was empty when first loading the data, we assign a value to it now.
+DublinCore(crude[[1]], tag="Creator") <- "John Smith" 
 ```
 
 Weighting of the term-document matrix
@@ -120,3 +131,6 @@ sci.electr.mail.sigremoved.p <- tm_map (sci.electr.mail.sigremoved, as.PlainText
 sci.electr.mail.sigremoved.p <- te_map (sci.electr.mail.sigremoved.p, tolower) 
 
 ```
+
+References
+http://cran.r-project.org/web/packages/tm/tm.pdf
