@@ -64,6 +64,8 @@ dis=dissimilarity(tdm, method="cosine")
 #the dissimilarity is between documents
 #visualize the dissimilarity results to matrix, here we are just printing part of the big matrix
 as.matrix(dis)[1:10, 1:10]
+#visualize the dissimilarity results as a heatmap
+heatmap(as.matrix(dis)[1:50, 1:50])
 
 #find associated terms given a term
 findAssocs(tdm, "science",0.3)
