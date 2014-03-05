@@ -50,14 +50,20 @@ help(tolower)
 Turn the corpus into Term-Document-Matrix
 ```python
 tdm <- TermDocumentMatrix (sci.electr.train.p)
+#the rows are terms, e.g.  issu, ist, item, ...
+#the columns are documents, e.g. "52434" "52446" "52464" "52717" ...
 
 #inspect part of the term-document matrix, a submatrix
 inspect(tdm[1:20, 1:100])
 
 #compute document dissimilarity based on the term-document matrix, need to install the proxy package
+#it's about distance between 2 documents
 install.packages('proxy')
 require('proxy')
 dis=dissimilarity(tdm, method="cosine")
+#the dissimilarity is between documents
+#visualize the dissimilarity results to matrix, here we are just printing part of the big matrix
+as.matrix(dis)[1:10, 1:10]
 
 #find associated terms given a term
 findAssocs(tdm, "science",0.3)
