@@ -121,7 +121,7 @@ sci.electr.mail[[1]]
 
 #remove mail signature
 #note it always remove -- (dash dash blank), and you can supply regular expressions for locating signature
-sci.electr.mail.sigremoved <- tm_map (sci.electr.train, removeSignature, marks = "^[-]+$")
+sci.electr.mail.sigremoved <- tm_map (sci.electr.mail, removeSignature, marks = "^[-]+$")
 #this removes --- signatures (dash, dash, or more dashes). examine the signature removed document
 sci.electr.mail.sigremoved[[1]]
 
