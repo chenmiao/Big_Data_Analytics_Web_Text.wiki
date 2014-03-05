@@ -92,3 +92,25 @@ tfidfTDM
 inspect(tfidfTDM[1:20, 1:20])
 
 ```
+You can read 20newsgroup as Mail, using the tm.plug.mail package. Then do some processing on the mail documents.
+```python
+#install the package, and load it
+install.packages('tm.plugin.mail')
+require('tm.plugin.mail')
+#read the corpus in above examples as Mail
+sci.electr.mail <- Corpus(DirSource(folderdir, encoding = "UTF-8"), readerControl=list(reader=readMail,language="en"))
+#examine metadata
+sci.electr.mail[[1]]
+
+#remove mail signature
+#note it always remove -- (dash dash blank), and you can supply regular expressions for locating signature
+sci.electr.mail.sigremoved <- tm_map (sci.electr.train, removeSignature, marks = "^[-]+$")
+#this removes --- signatures (dash, dash, or more dashes). examine the signature removed document
+sci.electr.mail.sigremoved[[1]]
+
+#then you can make it as PlainTextDocument. Note you have to do this before go ahead doing preprocessing such as tolower and stemDocument, or else it will result in warning and errors. 
+sci.electr.mail.sigremoved.p <- tm_map (sci.electr.mail.sigremoved, as.PlainTextDocument)
+#then you can do tolower and other preprocessing
+sci.electr.mail.sigremoved.p <- te_map (sci.electr.mail.sigremoved.p, tolower) 
+
+```
