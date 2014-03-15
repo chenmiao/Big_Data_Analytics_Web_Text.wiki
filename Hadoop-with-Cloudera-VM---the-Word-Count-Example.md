@@ -49,19 +49,26 @@ adding: org/myorg/WordCount$Reduce.class(in = 1611) (out= 649)(deflated 59%)
 [cloudera@localhost ~]$ ls
 ```
 
-### Get some files on HDFS
+### Put some files on HDFS
 This is a word frequency count job, and we will have some text files from which words will be counted. We make some short text files here in the current directory, and then put them in Hadoop Distributed File System (HDFS). The text files need to be on HDFS to run a Hadoop job. <br>
 ```sh
+#create a text file with content "Hello World Bye World" and save to file0
 [cloudera@localhost ~]$ echo "Hello World Bye World" >file0
+#create a text file with content "Hello Hadoop Bye Hadoop" and save to file1
 [cloudera@localhost ~]$ echo "Hello Hadoop Bye Hadoop" >file1
+
+#make a new directory "wordcount" in HDFS under the /user/cloudera/
 [cloudera@localhost ~]$ hadoop fs -mkdir /user/cloudera/wordcount
+#make a new directory on HDFS now that we have the /user/cloudera/wordcount directory
 [cloudera@localhost ~]$ hadoop fs -mkdir /user/cloudera/wordcount/input
 
+#put file0 to HDFS directory /user/cloudera/wordcount/input
 [cloudera@localhost ~]$ hadoop fs -put file0 /user/cloudera/wordcount/input
+#put file1 to HDFS directory /user/cloudera/wordcount/input
 [cloudera@localhost ~]$ hadoop fs -put file1 /user/cloudera/wordcount/input
 ```
 
-### Run the job
+### Run the Hadoop job
 In the terminal, run a Hadoop job, need to supply the .jar file, main class, input folder path on HDFS, output folder path on HDFS. <br>
 
 Important: the output folder cannot be an existing folder in HDFS, it will cause error if that's the case. Hadoop will create this folder during the run for you. Make sure the specified output folder does not exist on HDFS, and if so, delete it. <br>
@@ -116,7 +123,7 @@ Important: the output folder cannot be an existing folder in HDFS, it will cause
 
 ```
 Examine word count results, stored on a text file in the output folder in HDFS
-```
+```sh
 #list the files in the output folder (in HDFS)
 [cloudera@localhost ~]$ hadoop fs -ls /user/cloudera/wordcount/output
 Found 3 items
