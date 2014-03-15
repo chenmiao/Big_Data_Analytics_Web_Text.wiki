@@ -11,7 +11,7 @@ Download the Cloudera QUickstart Virtual Machine (VM) http://www.cloudera.com/co
 
 ### Compile jar
 Now we are in the VM. Open a terminal
-```
+```sh
 [cloudera@localhost ~]$ pwd
 /home/cloudera
 
