@@ -7,6 +7,10 @@ Download VirtualBox, a virtualization software package, according to the operati
 Download the Cloudera QUickstart Virtual Machine (VM) http://www.cloudera.com/content/dev-center/en/home/developer-admin-resources/quickstart-vm.html  <br>
 
 ### Import and start the VM
+In VirtualBox Manager, click File->Import Appliance
+Then input the file path of Cloudera VM in the prompt window. Import the Cloudera VM.
+
+After importing, in VirtualBox Manager, start the VM by right clicking and clicking "start"
 
 
 ### Compile wordcount.jar
