@@ -40,11 +40,11 @@ iris_svm <- svm(x,y, cross=10)
 summary(iris_svm)
 ```
 
-### Prerequisite
+### Text Mining
 
-Go through the [Text Preprocessing with R](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Text-Preprocessing-with-R) lab. We will make use of the text features generated from preprocessing using R TM package. <br>
+Prerequisite: Go through the [Text Preprocessing with R](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Text-Preprocessing-with-R) lab. We will make use of the text features generated from preprocessing using R TM package. <br>
 
-### Import the 20 newsgroup corpus
+Import the 20 newsgroup corpus<br>
 Download the 20 newsgroup 18828 version [20news-18828.tar.gz](http://qwone.com/~jason/20Newsgroups/20news-18828.tar.gz). This version does not have training/testing split.
 ```
 library('tm')
