@@ -115,4 +115,16 @@ library(SparseM)
 #specify the features, vector to be predicted, and kernel method in the svm model
 svm_model <- svm(dtm_matrix, classvec, kernel="linear")
 summary(svm_model)
+#inspect results
+pred <- predict(svm_model, dtm)
+table(pred,classvec)
 ```
+
+### 
+References
+[1] http://cran.r-project.org/web/packages/tm/tm.pdf <br>
+[2] http://stackoverflow.com/questions/9637278/r-tm-package-invalid-input-in-utf8towcs <br>
+[3] http://tm.r-forge.r-project.org/faq.html <br>
+
+### Acknowledgement
+Many thanks to the author of R TM package, Ingo Feinerer, for his help on using the package.
