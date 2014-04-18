@@ -35,3 +35,4 @@ Course website with syllabus and materials is [here](http://scholarwiki.indiana.
 
 [Hadoop with Cloudera VM (the Word Count Example)](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Hadoop-with-Cloudera-VM-(the-Word-Count-Example)) <br>
 
+[Developing Hadoop Programs in Eclipse](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Developing-Hadoop-Programs-in-Eclipse)
