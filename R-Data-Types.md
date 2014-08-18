@@ -18,7 +18,6 @@ Numeric <br>
 Integer
 ```R
 #use the as.integer function if you want to create an integer.
-
 > c=as.integer(10)   #make 10 as an integer type
 > c
 [1] 10
@@ -33,10 +32,27 @@ Integer
 ```
 
 Complex
+```R
+
+```
 
 Logical
+```R
+
+```
 
 Character
+```R
+
+```
+
+### Vector
+
+### List
+
+### Matrix
+
+### Data Frame
 
 
 References
