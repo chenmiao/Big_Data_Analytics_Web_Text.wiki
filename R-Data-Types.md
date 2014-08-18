@@ -3,7 +3,7 @@ R has several important data types: basic data types, vector, list, matrix, and 
 ### Basic data types
 Numeric <br>
 
-```
+```bash
 #a is integer 5, b is 0.3 a decimal, both are of type "numeric"
 > a=5
 
