@@ -16,6 +16,21 @@ Numeric <br>
 [1] "numeric"
 ```
 Integer
+```R
+#use the as.integer function if you want to create an integer.
+
+> c=as.integer(10)   #make 10 as an integer type
+> c
+[1] 10
+> class(c)  #check the data type of c, and it shows it's indeed an integer
+[1] "integer"
+
+#we can also use this function to coerce a decimal to integer
+> d=as.integer(10.5)
+> d
+[1] 10
+
+```
 
 Complex
 
