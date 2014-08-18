@@ -33,7 +33,10 @@ Integer
 
 Complex
 ```R
-
+#create a complex number using i, for example complex number 1+2i
+> e=1+2i
+> class(e)
+[1] "complex"
 ```
 
 Logical
