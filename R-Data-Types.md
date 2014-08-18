@@ -1,7 +1,8 @@
 R has several important data types: basic data types, vector, list, matrix, and data frame.
 
 ### Basic data types
-Numeric
+Numeric <br>
+
 `bash
 > a=5
 > b=0.3
