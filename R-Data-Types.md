@@ -41,6 +41,9 @@ Complex
 
 Logical
 ```R
+#This is TRUE or FALSE, usually from comparison 
+
+
 
 ```
 
@@ -60,4 +63,5 @@ Character
 
 References
 
-[R introduction](http://www.r-tutor.com/r-introduction)
+[R introduction](http://www.r-tutor.com/r-introduction) <br>
+[Quick-R](http://www.statmethods.net/input/datatypes.html)
