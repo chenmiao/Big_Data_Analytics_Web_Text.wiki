@@ -52,12 +52,22 @@ Logical
 #the comparison value is a Logical type
 > class(h)
 [1] "logical"
-
 ```
 
 Character
 ```R
+#R Character types are for string values
+> j="big data"
+> class(j)
+[1] "character"
 
+#other types can be coerced to Character type by using as.character() function
+> k=as.character(3.14)
+> k
+[1] "3.14"
+#the data type of k is Character
+> class(k)
+[1] "character"
 ```
 
 ### Vector
