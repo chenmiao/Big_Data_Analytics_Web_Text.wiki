@@ -71,6 +71,14 @@ Character
 ```
 
 ### Vector
+Vector is a single entity consisting of an ordered collection of numbers. It's a data type widely used in R. All members in a vector are of the same data type.
+```R
+#a vector of numeric values
+c(0,1,1,2,3,5,8,13,21,34)
+
+#a vector of character values
+c("I","like","green","tea","ice","cream")
+```
 
 ### List
 
