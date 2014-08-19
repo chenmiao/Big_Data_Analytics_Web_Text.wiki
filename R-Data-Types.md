@@ -71,16 +71,37 @@ Character
 ```
 
 ### Vector
-Vector is a single entity consisting of an ordered collection of numbers. It's a data type widely used in R. All members in a vector are of the same data type.
+Vector is a single entity consisting of an ordered collection of numbers. It's a data type widely used in R. All members (or "components" officially) in a vector are of the same data type.
 ```R
 #a vector of numeric values
-c(0,1,1,2,3,5,8,13,21,34)
+numvec <- c(0,1,1,2,3,5,8,13,21,34)
 
 #a vector of character values
-c("I","like","green","tea","ice","cream")
+charvec <- c("I","like","green","tea","ice","cream")
+
+#refer to the 5th element of numvec
+> numvec[5]
+[1] 3
 ```
 
 ### List
+An R list is an object consisting of an ordered collection of objects known as its components. The components in list can be of different data types.
+```R
+#a list containing 2 character components and 1 numeric component
+> l <- list("big data analytics", "z604",3)
+
+#we can assign names to each of the component so that we can easily refer them by name
+> l <- list(classname="big data analytics", classnumber="z604",credits=3)
+#refer to list components by name
+> l$classname
+[1] "big data analytics"
+
+#add a vector to the list
+> l <- list(classname="big data analytics", classnumber="z604",credits=3, students=c("John Smith", "Jane Smith"))
+#list components can also be referred to by index using double square [[ ]]]
+> l[[2]]
+[1] "z604"
+```
 
 ### Matrix
 
