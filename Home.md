@@ -5,6 +5,8 @@ Course website with syllabus and materials is [here](http://scholarwiki.indiana.
 ## Getting Started
 [Getting Started with R](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Getting-Started-with-R) <br>
 
+[R Data Types](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/R-Data-Types)
+
 [Data Science Tools](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Data-Science-Tools) <br>
 
 [Data Science Books (Free!)](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Data-Science-Books-(Free!))
