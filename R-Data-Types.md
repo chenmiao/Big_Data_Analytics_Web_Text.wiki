@@ -42,8 +42,16 @@ Complex
 Logical
 ```R
 #This is TRUE or FALSE, usually from comparison 
+> f=4
+> g=10
+#compare f and g, whether f>g, and pass the comparison value to h
+> h=f>g
+> h
+[1] FALSE
 
-
+#the comparison value is a Logical type
+> class(h)
+[1] "logical"
 
 ```
 
