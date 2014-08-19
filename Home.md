@@ -2,6 +2,8 @@ Welcome to the Big_Data_Analytics_Web_Text wiki!
 
 Course website with syllabus and materials is [here](http://scholarwiki.indiana.edu/Z604/)
 
+Hadoop use of the class is partially supported by the [AWS in Education Grant Award](http://aws.amazon.com/grants/)
+
 ## Getting Started
 [Getting Started with R](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Getting-Started-with-R) <br>
 
