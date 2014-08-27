@@ -104,7 +104,21 @@ An R list is an object consisting of an ordered collection of objects known as i
 ```
 
 ### Matrix
+Matrix is two-dimensional object, with rows and columns.  
+```
+> amatrix <- matrix(c(1,2,3,4,5,6), nrow=2, ncol=3)
+> amatrix
+     [,1] [,2] [,3]
+[1,]    1    3    5
+[2,]    2    4    6
 
+#note if byrow=TRUE, then means the numbers are arranged row by row, instead of column by column as the above example.
+> bmatrix <- matrix(c(1,2,3,4,5,6), nrow=2, ncol=3, byrow=TRUE)
+> bmatrix
+     [,1] [,2] [,3]
+[1,]    1    2    3
+[2,]    4    5    6
+```
 ### Data Frame
 
 
