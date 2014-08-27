@@ -105,7 +105,7 @@ An R list is an object consisting of an ordered collection of objects known as i
 
 ### Matrix
 Matrix is two-dimensional object, with rows and columns.  
-```
+```R
 > amatrix <- matrix(c(1,2,3,4,5,6), nrow=2, ncol=3)
 > amatrix
      [,1] [,2] [,3]
