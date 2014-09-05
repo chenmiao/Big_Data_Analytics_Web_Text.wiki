@@ -121,7 +121,7 @@ Matrix is two-dimensional object, with rows and columns.
 ```
 ### Data Frame
 Data.frame is a type of object in R. It's tabular-like, with rows and columns.
-```
+```R
 #create a data frame from scratch. Column is frequency of a particular word, row is document.
 > love_freq <- c(1,4,0,3)  
 > war_freq <- c(2,0,1,8)
