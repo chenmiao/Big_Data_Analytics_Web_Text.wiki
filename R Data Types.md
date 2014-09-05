@@ -1,0 +1,145 @@
+R has several important data types: basic data types, vector, list, matrix, and data frame.
+
+### Basic data types
+Numeric <br>
+
+```R
+#a is integer 5, b is 0.3 a decimal, and both are of type "numeric"
+> a=5
+
+> b=0.3
+
+> class(a)
+[1] "numeric"
+
+> class(b)
+[1] "numeric"
+```
+Integer
+```R
+#use the as.integer function if you want to create an integer.
+> c=as.integer(10)   #make 10 as an integer type
+> c
+[1] 10
+> class(c)  #check the data type of c, and it shows it's indeed an integer
+[1] "integer"
+
+#we can also use this function to coerce a decimal to integer
+> d=as.integer(10.5)
+> d
+[1] 10
+
+```
+
+Complex
+```R
+#create a complex number using i, for example complex number 1+2i
+> e=1+2i
+> class(e)
+[1] "complex"
+```
+
+Logical
+```R
+#This is TRUE or FALSE, usually from comparison 
+> f=4
+> g=10
+#compare f and g, whether f>g, and pass the comparison value to h
+> h=f>g
+> h
+[1] FALSE
+
+#the comparison value is a Logical type
+> class(h)
+[1] "logical"
+```
+
+Character
+```R
+#R Character types are for string values
+> j="big data"
+> class(j)
+[1] "character"
+
+#other types can be coerced to Character type by using as.character() function
+> k=as.character(3.14)
+> k
+[1] "3.14"
+#the data type of k is Character
+> class(k)
+[1] "character"
+```
+
+### Vector
+Vector is a single entity consisting of an ordered collection of numbers. It's a data type widely used in R. All members (or "components" officially) in a vector are of the same data type.
+```R
+#a vector of numeric values
+numvec <- c(0,1,1,2,3,5,8,13,21,34)
+
+#a vector of character values
+charvec <- c("I","like","green","tea","ice","cream")
+
+#refer to the 5th element of numvec
+> numvec[5]
+[1] 3
+```
+
+### List
+An R list is an object consisting of an ordered collection of objects known as its components. The components in list can be of different data types.
+```R
+#a list containing 2 character components and 1 numeric component
+> alist <- list("big data analytics", "z604",3)
+
+#we can assign names to each of the component so that we can easily refer them by name
+> alist <- list(classname="big data analytics", classnumber="z604",credits=3)
+#refer to list components by name
+> alist$classname
+[1] "big data analytics"
+
+#add a vector to the list
+> alist <- list(classname="big data analytics", classnumber="z604",credits=3, students=c("John Smith", "Jane Smith"))
+#list components can also be referred to by index using double square [[ ]]]
+> alist[[2]]
+[1] "z604"
+```
+
+### Matrix
+Matrix is two-dimensional object, with rows and columns.  
+```R
+> amatrix <- matrix(c(1,2,3,4,5,6), nrow=2, ncol=3)
+> amatrix
+     [,1] [,2] [,3]
+[1,]    1    3    5
+[2,]    2    4    6
+
+#note if byrow=TRUE, then means the numbers are arranged row by row, instead of column by column as the above example.
+> bmatrix <- matrix(c(1,2,3,4,5,6), nrow=2, ncol=3, byrow=TRUE)
+> bmatrix
+     [,1] [,2] [,3]
+[1,]    1    2    3
+[2,]    4    5    6
+```
+### Data Frame
+Data.frame is a type of object in R. It's tabular-like, with rows and columns.
+```
+#create a data frame from scratch. Column is frequency of a particular word, row is document.
+> love_freq <- c(1,4,0,3)  
+> war_freq <- c(2,0,1,8)
+> peace_freq <- c(0,0,3,5)
+> df <- data.frame(love_freq, war_freq, peace_freq)
+> df
+  love_freq war_freq peace_freq
+1         1        2          0
+2         4        0          0
+3         0        1          3
+4         3        8          5
+
+#tabular data in files such as .csv can be imported as Data Frame
+
+
+```
+
+References
+
+[R introduction](http://www.r-tutor.com/r-introduction) <br>
+[Quick-R](http://www.statmethods.net/input/datatypes.html)
