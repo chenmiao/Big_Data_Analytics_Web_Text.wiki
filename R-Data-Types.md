@@ -135,8 +135,16 @@ Data.frame is a type of object in R. It's tabular-like, with rows and columns.
 4         3        8          5
 
 #tabular data in files such as .csv can be imported as Data Frame
-
-
+#read a table on Internet
+> Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE) #load the data
+> head(Duncan)
+           type income education prestige
+accountant prof     62        86       82
+pilot      prof     72        76       83
+architect  prof     75        92       90
+author     prof     55        90       76
+chemist    prof     64        86       90
+minister   prof     21        84       87
 ```
 
 References
