@@ -9,6 +9,8 @@ Hadoop use of the class is partially supported by the [AWS (Amazon Web Services)
 
 [R Data Types](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/R-Data-Types)
 
+[R Data Plot](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/R-Data-Plot)
+
 [Data Science Tools](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Data-Science-Tools) <br>
 
 [Data Science Books (Free!)](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Data-Science-Books-(Free!))
