@@ -62,3 +62,9 @@ Below examples come from [John Fox's tutorial](http://socserv.mcmaster.ca/jfox/C
 [1] 12.96148
 
 ```
+### Help
+R has documentation, which you can refer to by using the help() function
+```R
+#you will see a pop-up window with documentation of the standard deviation function in R
+help(sd)
+```
