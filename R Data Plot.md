@@ -1,5 +1,3 @@
-Plot
-
 Read in data, still using the Duncan data set
 ```R
 > Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE) #load the data
@@ -52,6 +50,14 @@ Boxplot
 It shows quartiles, median, minimum, maximum dots.
 ```
 
+Scatterplot
+```R
+#examine the associations between two variables, e.g. education and income
+> plot(Duncan$education, Duncan$income)
+
+#see what happens if you feed the X axis a factor variable
+> plot(Duncan$type, Duncan$education)
+```
 
 Reference 
 
