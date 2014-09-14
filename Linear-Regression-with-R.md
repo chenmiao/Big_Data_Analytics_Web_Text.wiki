@@ -1,6 +1,6 @@
 Use the Duncan data as example, read it into as a Data Frame
 
-```python
+```R
 > Duncan <- read.table('http://socserv.socsci.mcmaster.ca/jfox/Courses/UCLA/Duncan.txt', header=TRUE)
 > attach(Duncan)
 ```
@@ -9,7 +9,7 @@ Use the Duncan data as example, read it into as a Data Frame
 * dependent variable: income <br>
 
 We expect to get some formula like this: income=a*education+b
-```python
+```R
 #first, let's plot a visual trend
 > plot(education, income)
 
@@ -29,7 +29,7 @@ Coefficients:
 The regression is then income=0.5949*education+10.6035
 
 Now given a person Smith with education score of 100, let's see the predicted income of this person from the regression result
-```python
+```R
 #get the coefficients from the linear model
 > coeffs=coefficients(simplelm)
 > coeffs
@@ -49,7 +49,7 @@ Now given a person Smith with education score of 100, let's see the predicted in
 70.08944 
 ```
 ### Interpreting the linear model
-```python
+```R
 #R Squared, or Coefficient of determination
 #it measures the proportion of total variation of outcomes explained by the regression model
 > summary(simplelm)$r.squared
@@ -64,6 +64,7 @@ Now given a person Smith with education score of 100, let's see the predicted in
 > strres=rstandard(simplelm)  #get standardized residuals
 > qqnorm(strres, ylab="standardized residuals", xlab="normal scores", main="
 +        Duncan")  #plot it with normal distribution
+> qqline(strres)
 
 #significance test: is education significantly related to income?
 > summary(simplelm)
@@ -88,7 +89,7 @@ F-statistic: 47.51 on 1 and 43 DF,  p-value: 1.84e-08
 
 ```
 ### Multiple Regression
-```python
+```R
 > multilm <- lm(prestige ~ education + income, data=Duncan)  #fit the model
 > summary(multilm)
 
