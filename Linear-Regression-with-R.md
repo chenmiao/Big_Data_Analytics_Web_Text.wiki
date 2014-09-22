@@ -43,7 +43,7 @@ Now given a person Smith with education score of 100, let's see the predicted in
    70.08944 
 
 #Alternatively, instead of entering the coefficients manually, we can create a new data frame with the single education value of Smith, and apply predict() to it
-> newdata=data.frame(eduSmith=100)
+> newdata=data.frame(education=c(100))
 > predict(simplelm,newdata)
        1 
 70.08944 
