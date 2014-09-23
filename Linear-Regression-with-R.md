@@ -117,3 +117,7 @@ Resources
 
 [1] http://www.r-tutor.com/elementary-statistics/simple-linear-regression
 [2] tutorial to ANOVA http://www.stat.columbia.edu/~martin/W2024/R3.pdf
+
+Class Exercise
+Download data from http://www.ifriresearch.net/resources/data/ get the first data set on the webpage "Data-set: ‘Carbon storage and livelihoods’" <br>
+Understand the data, and see what regression tasks you can perform.
