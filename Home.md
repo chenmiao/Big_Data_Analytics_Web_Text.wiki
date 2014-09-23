@@ -7,13 +7,15 @@ Hadoop use of the class is partially supported by the [AWS (Amazon Web Services)
 ## Getting Started
 [Getting Started with R](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Getting-Started-with-R) <br>
 
+[Data Science Tools](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Data-Science-Tools) <br>
+
+[Data Science Books (Free!)](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Data-Science-Books-(Free!))
+## Basics Statistics
 [R Data Types](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/R-Data-Types)
 
 [R Data Plot](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/R-Data-Plot)
 
-[Data Science Tools](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Data-Science-Tools) <br>
-
-[Data Science Books (Free!)](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Data-Science-Books-(Free!))
+[T-test and ANOVA in R](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/T-test-and-ANOVA-with-R)
 
 ## Data Preparation
 
