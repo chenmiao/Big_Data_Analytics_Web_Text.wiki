@@ -38,3 +38,4 @@ Overall model significance, using chi-square significance
 > with(mylogit, df.null - df.residual)  #degree of freedom for the difference of the 2 models
 > with(mylogit, pchisq(null.deviance - deviance, df.null - df.residual, lower.tail = FALSE))  #p-value
 ```
+Refer to the tutorial page at http://www.ats.ucla.edu/stat/r/dae/logit.htm for more code and interpretations.
