@@ -46,14 +46,14 @@ bin/mongo
 ```
 
 5.In mongo terminal, 
-```
+```mongo
 “show dbs” #show existing DBs
 
 local	0.078125GB
 ```
 
 6.Create and switch to a new database newDB
-```
+```mongodb
 use newDB
 ```
 Then `show dbs` again. You should find the new database. 
