@@ -39,7 +39,7 @@ You may need
 ```bash
 sudo bin/mongod --dbpath DB/
 ```
-
+Refer [here](http://docs.mongodb.org/manual/reference/configuration-options/#storage.dbPath) for where mongodb stores your data by default
 4.Open another terminal. Start Mongo: 
 ```
 bin/mongo
