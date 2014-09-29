@@ -6,7 +6,8 @@ Refer to the [Installation Guide](http://docs.mongodb.org/manual/installation/) 
 * [Getting Started](http://docs.mongodb.org/manual/tutorial/getting-started/) - Connecting to a database, Creating a collection and inserting documents, Querying on collections and documents.
 * [CRUD Operations](http://docs.mongodb.org/manual/crud/) - Create, Read, Update, Delete
 
-1.Download the JSON format test data “sales.json”  (sales data for customers)  
+### Hands-on Experience
+1.Download the JSON format test data [sales.json](http://pages.iu.edu/~miaochen/z604_fall2014/sales.json)  (sales data for customers)  
 Data example:
 ```json
 { "_id" : { "$oid" : "52f82a4c9162206f8f618fb7" }, 
@@ -18,9 +19,9 @@ Data example:
 		{ "itemID" : "nnn", "qty" : 5, "price" : 2.5 } ] 
 }
 ```
-Note that `"item"` is embedded documents.  
+Note that `"items"` is embedded documents.  
 
-2.Download the CVS format test data “flight.csv”   (flight delay dataset, with headline)  
+2.Download the CVS format test data [flight.csv](http://pages.iu.edu/~miaochen/z604_fall2014/flight.csv)   (flight delay dataset, with header)  
 
 Data example
 ```
