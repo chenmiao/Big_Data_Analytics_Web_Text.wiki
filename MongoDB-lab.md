@@ -6,7 +6,7 @@ Refer to the [Installation Guide](http://docs.mongodb.org/manual/installation/) 
 * [Getting Started](http://docs.mongodb.org/manual/tutorial/getting-started/) - Connecting to a database, Creating a collection and inserting documents, Querying on collections and documents.
 * [CRUD Operations](http://docs.mongodb.org/manual/crud/) - Create, Read, Update, Delete
 
-### Hands-on Experience
+### Hands-on Practice
 1.Download the JSON format test data [sales.json](http://pages.iu.edu/~miaochen/z604_fall2014/sales.json)  (sales data for customers)  
 Data example:
 ```json
