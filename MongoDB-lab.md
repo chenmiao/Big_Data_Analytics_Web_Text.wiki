@@ -24,7 +24,7 @@ Note that `"items"` is embedded documents.
 2.Download the CVS format test data [flight.csv](http://pages.iu.edu/~miaochen/z604_fall2014/flight.csv)   (flight delay dataset, with header)  
 
 Data example
-```
+```json
 "ORIGIN_AIRPORT_ID","ORIGIN_AIRPORT_SEQ_ID","ORIGIN_CITY_MARKET_ID","DEST_AIRPORT_ID","DEST_AIRPORT_SEQ_ID","DEST_CITY_MARKET_ID","DEP_DELAY_NEW",
 10135,1013503,30135,11433,1143302,31295,0.00,
 10135,1013503,30135,11433,1143302,31295,132.00,
@@ -113,7 +113,7 @@ db.sales.find()
 
 ```
 Second query, returns all the documents in sales collection where cust_name = “Miao”:
-```
+```json
 db.sales.find({cust_name: "Miao"})
 
 { "_id" : ObjectId("52f82a4f9162206f8f618fb8"), "cust_name" : "Miao", "ord_date" : ISODate("2011-11-02T04:00:00Z"), "price" : 16, "items" : [ 	{ 	"itemID" : "aaa", 	"qty" : 3, 	"price" : 2 }, 	{ 	"itemID" : "nnn", 	"qty" : 4, 	"price" : 2.5 } ] }
@@ -121,7 +121,7 @@ db.sales.find({cust_name: "Miao"})
 
 ```
 Third query, returns all the documents in sales collection where cust_name = “Liu” and price larger than $25; result sort by price descending: 
-```
+```json
 db.sales.find({cust_name: "Liu", price: {$gt: 25}}).sort({price: -1})
 
 { "_id" : ObjectId("52f82a519162206f8f618fb9"), "cust_name" : "Liu", "ord_date" : ISODate("2012-12-14T05:00:00Z"), "price" : 50, "items" : [ 	{ 	"itemID" : "mmm", 	"qty" : 10, 	"price" : 2.5 }, 	{ 	"itemID" : "nnn", 	"qty" : 10, 	"price" : 2.5 } ] }
@@ -129,7 +129,7 @@ db.sales.find({cust_name: "Liu", price: {$gt: 25}}).sort({price: -1})
 
 ```
 11.Print customer name, order data, and total price (sum) for all the sales where order data > 01/01/2011  
-```
+```json
 db.sales.group ( {
                    key: { cust_name: 1, ord_date: 1 },
                    cond: { ord_date: { $gt: new Date( '01/01/2011' ) } },
@@ -160,7 +160,7 @@ db.sales.group ( {
 ```
 
 12.For sales collection, aggregate price (to sum) for each order date, where cust_name = “Liu”  
-```
+```json
 db.sales.aggregate (
  { $match : { cust_name: "Liu" }},
  { $group : { _id: "$ord_date", total: { $sum: "$price"}}}
@@ -188,7 +188,7 @@ db.sales.aggregate (
 Please interpret this result.  
 
 13.Experience MapReduce with MongoDB. Map function key = customer name; value = price. Reduce sum prices for each customer. Result will be printed in a new collection named `customers_total`. 
-```
+```json
 db.sales.mapReduce (
 		function() { emit( this.cust_name, this.price )},
 		function(key, values) { return Array.sum(values) },
@@ -212,7 +212,7 @@ db.sales.mapReduce (
 ```
 Question: what the result means? Interpret please… 
 	Access result by:
-```
+```json
 db.customers_total.find()
 
 { "_id" : "Liu", "value" : 104 }
@@ -220,7 +220,7 @@ db.customers_total.find()
 
 ```
 14.For flight collection, group by `ORIGIN_AIRPORT_ID`, and show distinct `ORIGIN_AIRPORT_ID` list:
-```
+```json
 db.flight.distinct("ORIGIN_AIRPORT_ID")
 
 [
@@ -234,7 +234,7 @@ db.flight.distinct("ORIGIN_AIRPORT_ID")
 ]
 ```
 15.Explain the following query: 
-```
+```js
 db.flight.group( {
  	key: {DEST_AIRPORT_ID:1},
  	cond:{ORIGIN_AIRPORT_ID:10135, DEP_DELAY_NEW:{$gt: 0}},
@@ -272,13 +272,13 @@ db.flight.group( {
 ```
 16.Test Index.  
 First, we will search the flight collection with the following query:
-```
+```json
 db.flight.find({ORIGIN_AIRPORT_ID: 10135})
 ```
 
 You will get a large number of results.
 Let’s ask MongoDB to explain this query for us:
-```
+```json
 db.flight.find({ORIGIN_AIRPORT_ID: 10135}).explain()
 {
 	"cursor" : "BasicCursor",
@@ -303,12 +303,12 @@ db.flight.find({ORIGIN_AIRPORT_ID: 10135}).explain()
 You should get the above result. Which means, we are using “BasicCusor” to search the flight collection. While we get 300 results from this query, the actual number of search is 509,519 (nscannedObjects, all the documents in the flight collection). The total time for executing this query (in my machine) is 229 millis. 
 
 Let’s try to improve the search performance by creating an index for field `ORIGIN_AIRPORT_ID`:
-```
+```json
 db.flight.ensureIndex({ORIGIN_AIRPORT_ID: 1})
 ```
 
 Then, please test the same query again:
-```
+```json
 db.flight.find({ORIGIN_AIRPORT_ID: 10135}).explain()
 
 {
