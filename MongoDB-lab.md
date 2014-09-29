@@ -46,14 +46,14 @@ bin/mongo
 ```
 
 5.In mongo terminal, 
-```mongo
+```
 “show dbs” #show existing DBs
 
 local	0.078125GB
 ```
 
 6.Create and switch to a new database newDB
-```mongodb
+```
 use newDB
 ```
 Then `show dbs` again. You should find the new database. 
@@ -77,7 +77,7 @@ show collections
 (new sales and flight collections should be there.)
 
 9.Show DB statistics.  
-```
+```json
 db.stats()
 
 {
@@ -102,7 +102,7 @@ db.stats()
 10.Show (search) the content (documents) of the sales collection.  
 
 First query, returns all the documents in sales collection:   
-```
+```json
 db.sales.find()
 
 { "_id" : ObjectId("52f82a4c9162206f8f618fb7"), "cust_name" : "Liu", "ord_date" : ISODate("2011-11-14T05:00:00Z"), "price" : 25, "items" : [ 	{ 	"itemID" : "mmm", 	"qty" : 5, 	"price" : 2.5 }, 	{ 	"itemID" : "nnn", 	"qty" : 5, 	"price" : 2.5 } ] }
