@@ -32,11 +32,11 @@ Data example
 `DEP_DELAY_NEW`: minutes the flight delay from the `"ORIGIN_AIRPORT_ID"` to `"DEST_AIRPORT_ID"`. (0 means on time)
 
 3.Start MongoDB with commend from MongoDB folder (you need to create a DB folder):  
-```
+```bash
 bin/mongod --dbpath DB/
 ```
 You may need 
-```
+```bash
 sudo bin/mongod --dbpath DB/
 ```
 
