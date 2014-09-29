@@ -3,8 +3,8 @@
 Refer to the [Installation Guide](http://docs.mongodb.org/manual/installation/) for installing mongonDB on different OSs.
 
 ### Basic Operations
-[Getting Started](http://docs.mongodb.org/manual/tutorial/getting-started/) - Connecting to a database, Creating a collection and inserting documents, Querying on collections and documents.
-[CRUD Operations](http://docs.mongodb.org/manual/crud/) - Create, Read, Update, Delete
+* [Getting Started](http://docs.mongodb.org/manual/tutorial/getting-started/) - Connecting to a database, Creating a collection and inserting documents, Querying on collections and documents.
+* [CRUD Operations](http://docs.mongodb.org/manual/crud/) - Create, Read, Update, Delete
 
 1.Download the JSON format test data “sales.json”  (sales data for customers)  
 Data example:
