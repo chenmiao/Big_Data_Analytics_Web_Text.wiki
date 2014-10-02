@@ -31,7 +31,7 @@ Hadoop use of the class is partially supported by the [AWS (Amazon Web Services)
 
 ## Data Store
 
-[MongoDB lab](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/MongoDB-lab)
+[MongoDB lab](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/MongoDB-lab) <br>
 [Neo4j Lab](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Neo4j-Lab)
 
 ## Machine Learning, Text Mining
