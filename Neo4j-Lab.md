@@ -73,7 +73,7 @@ RETURN movie
 If "miao" have other friends other than "jane" (you can add more friends and ratings to "miao" on the graph), recommend "miao" all the movies that her friends has rated higher than 3
 ```
 MATCH (movie:Movie) <- [userrates:rates] - (:User) <- [:friendWith] - (usermiao:User {name:"miao"})
-WHERE friend.rating > 3
+WHERE userrates.rating > 3
 RETURN movie
 ```
 
