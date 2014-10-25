@@ -10,7 +10,7 @@ The data is on the page of https://sandbox.htrc.illinois.edu/HTRC-UI-Portal2/Fea
 I am using the sample data on the page for demo purpose, which contains 1,000 JSON files. You can also download all the data and the analysis workflow will be the same.
 
 ### Unzip the JSON files
-Unzip the .tar file after downloading. In the unzipped folder, you will find the files are in *.json.bz2 format, and so we need to unzip these .bz2 files to make them plain .json files. Use the below shell script to unzip them. Save the below commands as a .sh file, e.g. unzip_jsonbz2.sh
+Unzip the .tar file after downloading. In the unzipped folder, you will find the files are in *.json.bz2 format, and so we need to unzip these .bz2 files to make them plain .json files. Use the below shell script to unzip them. In a text editor save the below commands as a .sh file, e.g. unzip_jsonbz2.sh
 
 ```bash
 #this decompress a bunch of json files, in a folder in a recursive way
