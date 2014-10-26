@@ -26,7 +26,7 @@ do
   bzip2 -ckd $zipfile > $outfolder\/`basename ${zipfile%.*}`
 done
 ```
-Make sure you create the output folder before running the above script
+Make sure you create the output folder before running the above script. In a terminal, input
 ```bash
 mkdir dir_output_json_folder
 ```
@@ -38,4 +38,24 @@ Now you should have a bunch of .json files in the dir_output_json_folder folder
 
 
 ### Import the JSON files to MongoDB
-Under mongo shell, input
+We also use a shell script to do this. Save the below shell script as an .sh file, e.g. import-json-to-mongodb.sh
+```
+jsonfolder="dir_output_json_folder"
+
+ls $jsonfolder -1 *.json | sed 's/.json$//' | while read book; do 
+    mongoimport --db htrcfeatures --collection sample --file $jsonfolder\/$book.json; 
+done
+```
+The above transcript loops through the folder of the JSON files, and import each JSON file to the the "sample" collection of the "htrcfeatures" database. 
+
+### Performing Aggregation in MongoDB
+Now we have all the volume JSON files in the "sample" collection in MongoDB (database=htrcfeatures), and we can run some aggregation to get statistical information of the volumes.
+
+First, let's get count of English books in the collection. In mongo shell, input
+```shell
+db.sample.find(
+... {"metadata.language":"eng"}
+... ).count()
+```
+
+Suppose I'm interested in country and language information, i.e. the count of country and language. <br>
