@@ -85,7 +85,7 @@ db.sample.group(
 ```
 ### Export Query Result
 Note all the aggregation results are in JSON format. You can export .csv output by using the mongoexport command in a terminal
-```
+```bash
 mongoexport --db htrcfeatures --collection sample --csv --fields "metadata.language","metadata.pubDate", --out country-lang.csv 
 ```
 This will export language and pubDate fields of the .json files in the "sample" collection, to a CSV file.
