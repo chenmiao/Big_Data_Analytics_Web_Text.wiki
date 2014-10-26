@@ -58,4 +58,34 @@ db.sample.find(
 ... ).count()
 ```
 
-Suppose I'm interested in country and language information, i.e. the count of country and language. <br>
+Count number by languages, using the group() function. In mongo shell, input
+```bash
+db.sample.group(
+ {
+   key: {"metadata.language":1},
+   reduce:function(curr,result) {
+     result.count++;
+   },
+   initial:{count:0}
+ }
+)
+```
+
+Count number by language and pubDate fields. Input the command below in mongo shell
+```bash
+db.sample.group(
+ {
+   key: {"metadata.language":1, "metadata.pubDate":1},
+   reduce:function(curr,result) {
+     result.count++;
+   },
+   initial:{count:0}
+ }
+)
+```
+### Export Query Result
+Note all the aggregation results are in JSON format. You can export .csv output by using the mongoexport command in a terminal
+```
+mongoexport --db htrcfeatures --collection sample --csv --fields "metadata.language","metadata.pubDate", --out country-lang.csv 
+```
+This will export language and pubDate fields of the .json files in the "sample" collection, to a CSV file.
