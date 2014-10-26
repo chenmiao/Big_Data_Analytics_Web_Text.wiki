@@ -31,7 +31,7 @@ Make sure you create the output folder before running the above script. In a ter
 mkdir dir_output_json_folder
 ```
 Then run the unzip_jsonbz2.sh shell script
-```
+```bash
 sh unzip_jsonbz2.sh
 ```
 Now you should have a bunch of .json files in the dir_output_json_folder folder
@@ -39,7 +39,7 @@ Now you should have a bunch of .json files in the dir_output_json_folder folder
 
 ### Import the JSON files to MongoDB
 We also use a shell script to do this. Save the below shell script as an .sh file, e.g. import-json-to-mongodb.sh
-```
+```bash
 jsonfolder="dir_output_json_folder"
 
 ls $jsonfolder -1 *.json | sed 's/.json$//' | while read book; do 
@@ -52,7 +52,7 @@ The above transcript loops through the folder of the JSON files, and import each
 Now we have all the volume JSON files in the "sample" collection in MongoDB (database=htrcfeatures), and we can run some aggregation to get statistical information of the volumes.
 
 First, let's get count of English books in the collection. In mongo shell, input
-```shell
+```bash
 db.sample.find(
 ... {"metadata.language":"eng"}
 ... ).count()
