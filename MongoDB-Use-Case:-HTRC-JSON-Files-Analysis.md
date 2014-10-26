@@ -46,7 +46,12 @@ ls $jsonfolder -1 *.json | sed 's/.json$//' | while read book; do
     mongoimport --db htrcfeatures --collection sample --file $jsonfolder\/$book.json; 
 done
 ```
-The above transcript loops through the folder of the JSON files, and import each JSON file to the the "sample" collection of the "htrcfeatures" database. 
+The above transcript loops through the folder of the JSON files, and import each JSON file to the the "sample" collection of the "htrcfeatures" database. <br>
+
+Run the shell script in the terminal
+```bash
+sh import-json-to-mongodb.sh
+```
 
 ### Performing Aggregation in MongoDB
 Now we have all the volume JSON files in the "sample" collection in MongoDB (database=htrcfeatures), and we can run some aggregation to get statistical information of the volumes.
