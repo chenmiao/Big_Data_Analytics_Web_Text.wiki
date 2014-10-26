@@ -27,11 +27,11 @@ do
 done
 ```
 Make sure you create the output folder before running the above script. In a terminal, input
-```bash
+```sh
 mkdir dir_output_json_folder
 ```
 Then run the unzip_jsonbz2.sh shell script
-```bash
+```sh
 sh unzip_jsonbz2.sh
 ```
 Now you should have a bunch of .json files in the dir_output_json_folder folder
