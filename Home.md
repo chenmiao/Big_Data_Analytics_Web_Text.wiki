@@ -46,3 +46,5 @@ Hadoop use of the class is partially supported by the [AWS (Amazon Web Services)
 [Hadoop with Cloudera VM (the Word Count Example)](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Hadoop-with-Cloudera-VM-(the-Word-Count-Example)) <br>
 
 [Developing Hadoop Programs in Eclipse](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Developing-Hadoop-Programs-in-Eclipse)
+
+[Amazon Web Service (AWS)](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Amazon-Web-Service-(AWS))
