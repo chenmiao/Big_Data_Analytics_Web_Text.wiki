@@ -32,8 +32,11 @@ all <- Corpus(DirSource("The directory of 20news-bydate folder", encoding = "UTF
 Now that we have the corpus, we can do some preprocessing using tm_map function. It uses 2 parameters: one is the Corpus object on which you want to transform or preprocess, the other is the transformation function. It is convenient so that you don't need to loop through each document
 
 ```python
-#change text to lower cases
+#change text to lower cases. Note the below command is good for tm package 0.5.10
 sci.electr.train.p <- tm_map (sci.electr.train, tolower)
+#if you're using the current tm package, 0.6.0, then use the command below
+sci.electr.train.p <- tm_map (sci.electr.train, content_transformer(tolower))
+
 #remove punctuations
 sci.electr.train.p <- tm_map (sci.electr.train.p, removePunctuation)
 #strip extra whitespaces
