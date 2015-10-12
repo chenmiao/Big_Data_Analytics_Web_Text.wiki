@@ -113,7 +113,7 @@ library(Matrix)
 library(SparseM)
 
 # convert dtm to dtm_matrix using sparse storage
-dtm_matrix=Matrix(dtm,sparse=T)
+dtm_matrix=as.matrix.csr(as.matrix(dtm))
 #specify the features, vector to be predicted, and kernel method in the svm model
 svm_model <- svm(dtm_matrix, classvec, kernel="linear")
 summary(svm_model)
