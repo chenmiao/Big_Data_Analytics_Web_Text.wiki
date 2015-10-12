@@ -112,6 +112,8 @@ install.packages('SparseM')
 library(Matrix)
 library(SparseM)
 
+# note here we need to convert dtm to dtm_matrix
+# the following code will not run directly.
 #specify the features, vector to be predicted, and kernel method in the svm model
 svm_model <- svm(dtm_matrix, classvec, kernel="linear")
 summary(svm_model)
