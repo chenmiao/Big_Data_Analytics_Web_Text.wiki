@@ -92,7 +92,7 @@ classvec <- vector()
 
 #loop all the files: for each document, make its parent folder name as the class label of this document, and put the class label value in classvec vector
 alldir$fileList  #display all the files
-for (filedir in alldir$FileList) {
+for (filedir in alldir$fileList) {
 
 classlabel=basename(dirname(filedir))
 classvec=c(classvec,classlabel)
