@@ -91,7 +91,7 @@ Now we build a vector for holding class labels, it should the same number of row
 classvec <- vector()
 
 #loop all the files: for each document, make its parent folder name as the class label of this document, and put the class label value in classvec vector
-alldir$FileList  #display all the files
+alldir$fileList  #display all the files
 for (filedir in alldir$FileList) {
 
 classlabel=basename(dirname(filedir))
@@ -112,8 +112,8 @@ install.packages('SparseM')
 library(Matrix)
 library(SparseM)
 
-# note here we need to convert dtm to dtm_matrix
-# the following code will not run directly.
+# convert dtm to dtm_matrix using sparse storage
+dtm_matrix=Matrix(dtm,sparse=T)
 #specify the features, vector to be predicted, and kernel method in the svm model
 svm_model <- svm(dtm_matrix, classvec, kernel="linear")
 summary(svm_model)
