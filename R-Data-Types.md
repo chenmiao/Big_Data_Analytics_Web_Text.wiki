@@ -195,6 +195,23 @@ minister   prof     21        84       87
 [1] 3.02765
 ```
 
+**R user-written functions**
+```R
+> word_count <- function(wordvec) {
++ word_freq <- as.data.frame(table(wordvec))
++ return (word_freq)
++ }
+> word_count(wordvec)
+     wordvec Freq
+1      cream    1
+2      green    2
+3        ice    2
+4    Indiana    1
+5        tea    1
+6 University    1
+> 
+```
+
 References
 
 [R introduction](http://www.r-tutor.com/r-introduction) <br>
