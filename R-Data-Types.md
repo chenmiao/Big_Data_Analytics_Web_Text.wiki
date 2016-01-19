@@ -213,7 +213,6 @@ All functions return a value. Normally, the returned value is the last expressio
 4    Indiana    1
 5        tea    1
 6 University    1
-> 
 ```
 
 References
