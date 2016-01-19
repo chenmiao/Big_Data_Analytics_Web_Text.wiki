@@ -9,6 +9,7 @@ Numeric <br>
 
 > b=0.3
 
+#use function class() to see the class type a variable
 > class(a)
 [1] "numeric"
 
