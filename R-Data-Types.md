@@ -178,6 +178,23 @@ chemist    prof     64        86       90
 minister   prof     21        84       87
 ```
 
+### Functions
+
+**R built-in functions**
+```R
+> num <- 1:10
+> num
+ [1]  1  2  3  4  5  6  7  8  9 10
+> mean(num)
+[1] 5.5
+> var(num)
+[1] 9.166667
+> log(num)
+ [1] 0.0000000 0.6931472 1.0986123 1.3862944 1.6094379 1.7917595 1.9459101 2.0794415 2.1972246 2.3025851
+> sd(num)
+[1] 3.02765
+```
+
 References
 
 [R introduction](http://www.r-tutor.com/r-introduction) <br>
