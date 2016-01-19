@@ -73,6 +73,7 @@ Character
 
 Factor
 ```R
+#for storing categorical variables
 #create a vector composed of "M" or "F" elements
 > gender <- c("F", "M", "M", "F", "F", "M", "F", "M", "F", "M")
 #R doesn't automatically recognize this vector as factor, but rather consider it as character
