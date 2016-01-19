@@ -196,6 +196,7 @@ minister   prof     21        84       87
 ```
 
 **R user-written functions**
+All functions return a value. Normally, the returned value is the last expression in the function body; can use the “return” keyword.
 ```R
 > word_count <- function(wordvec) {
 + word_freq <- as.data.frame(table(wordvec))
