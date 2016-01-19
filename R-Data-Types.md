@@ -71,6 +71,19 @@ Character
 [1] "character"
 ```
 
+Factor
+```R
+#create a vector composed of "M" or "F" elements
+> gender <- c("F", "M", "M", "F", "F", "M", "F", "M", "F", "M")
+#R doesn't automatically recognize this vector as factor, but rather consider it as character
+> class(gender)
+[1] "character"
+#use factor() function to make the vector as factor type
+> gender <- factor(gender)
+> class(gender)
+[1] "factor"
+```
+
 ### Vector
 Vector is a single entity consisting of an ordered collection of numbers. It's a data type widely used in R. All members (or "components" officially) in a vector are of the same data type.
 ```R
