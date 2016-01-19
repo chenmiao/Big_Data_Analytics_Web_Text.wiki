@@ -133,7 +133,23 @@ Matrix is two-dimensional object, with rows and columns.
      [,1] [,2] [,3]
 [1,]    1    2    3
 [2,]    4    5    6
+
+#get the matrix element at row2, column 3
+> bmatrix[2,3]
+[1] 6
+#get the 2nd row
+> bmatrix[2,]
+[1] 4 5 6
+#get the 3rd column
+> bmatrix[,3]
+[1] 3 6
+#get the 1st and 2nd rows
+> bmatrix[c(1,2),]
+     [,1] [,2] [,3]
+[1,]    1    2    3
+[2,]    4    5    6
 ```
+
 ### Data Frame
 Data.frame is a type of object in R. It's tabular-like, with rows and columns.
 ```R
