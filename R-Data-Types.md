@@ -193,6 +193,15 @@ minister   prof     21        84       87
  [1] 0.0000000 0.6931472 1.0986123 1.3862944 1.6094379 1.7917595 1.9459101 2.0794415 2.1972246 2.3025851
 > sd(num)
 [1] 3.02765
+
+> bmatrix
+     [,1] [,2] [,3]
+[1,]    1    2    3
+[2,]    4    5    6
+#use apply() function to calculate mean of each row in the bmatrix Matrix. The second parameter, "1", means
+#it's for applying the mean() function to rows, and "2" means applying to columns.
+> apply(bmatrix, 1, mean)
+[1] 2 5
 ```
 
 **R user-written functions**
