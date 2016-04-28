@@ -34,6 +34,7 @@ PyMix")
 
 ### 4. On Ubuntu, need to install GSL library, and also install GSL development
 sudo apt-get install libgsl0-dev
+sudo apt-get install libgsl0ldbl
 
 And then I successfully installed the package by running these commands in terminal!
 
