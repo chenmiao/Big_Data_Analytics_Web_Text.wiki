@@ -48,3 +48,6 @@ Hadoop use of the class is partially supported by the [AWS (Amazon Web Services)
 [Developing Hadoop Programs in Eclipse](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Developing-Hadoop-Programs-in-Eclipse)
 
 [Amazon Web Service (AWS)](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Amazon-Web-Service-(AWS))
+
+## MISC
+[Installing PyMix package](https://github.com/chenmiao/Big_Data_Analytics_Web_Text/wiki/Installing-Pymix-Package)
