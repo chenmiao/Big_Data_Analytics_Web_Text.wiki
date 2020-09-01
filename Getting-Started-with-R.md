@@ -8,7 +8,9 @@ install by clicking on the downloaded package
 For **Windows**, download at http://cran.r-project.org/bin/windows/base/R-3.0.2-win.exe
 install by clicking on the downloaded package
 
-You can also install [R studio](http://www.rstudio.com/), and IDE (interactive development environment) for R 
+You can also use Jupyter (R) at https://jupyter.org/install and Web access via https://jupyter.org/try
+
+Some other choice: [R studio](http://www.rstudio.com/), and IDE (interactive development environment) for R 
 
 ### A simple example
 After installing, you will have R and R Console (R.app) on your computer.
