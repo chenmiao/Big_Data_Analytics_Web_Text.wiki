@@ -10,7 +10,7 @@ Need to install these libraries
 ```
 Read in data and examine the data 
 ```R
-> mydata <- read.csv("http://www.ats.ucla.edu/stat/data/binary.csv")
+> mydata <- read.csv("https://stats.idre.ucla.edu/stat/data/binary.csv")
 > head(mydata)
 
 > summary(mydata)
